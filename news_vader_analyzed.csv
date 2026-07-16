@@ -1,0 +1,1022 @@
+Date,Headline,Sentiment,Headline_Clean,Pos_Score,Neg_Score,Neu_Score,Compound_Score,VADER_Sentiment
+2024-07-15,Meta reports results in line with market expectations,neutral,meta reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-07-16,Trading volume for Salesforce remains below average this week,neutral,trading volume for salesforce remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-16,Salesforce appoints new board member from technology sector,neutral,salesforce appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-07-16,Tech sector boom pushes Intel shares higher,positive,tech sector boom pushes intel shares higher,0.51,0.0,0.49,0.6369,positive
+2024-07-16,Netflix announces organizational restructuring with neutral market impact,neutral,netflix announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-07-16,Microsoft reports surge in subscription growth exceeding expectations,positive,microsoft reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-07-16,Netflix releases annual sustainability report highlighting ESG progress,neutral,netflix releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-07-17,"Federal Reserve signals rate cuts, boosting Airbnb valuation",positive,"federal reserve signals rate cuts, boosting airbnb valuation",0.226,0.208,0.566,0.0516,positive
+2024-07-17,Salesforce holds annual shareholder meeting with no major announcements,neutral,salesforce holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-07-17,Trading volume for NVIDIA remains below average this week,neutral,trading volume for nvidia remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-17,Adobe reports results in line with market expectations,neutral,adobe reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-07-17,Uber loses major government contract to competitor,negative,uber loses major government contract to competitor,0.0,0.302,0.698,-0.3804,negative
+2024-07-17,Supply chain crisis forces Apple to halt production temporarily,negative,supply chain crisis forces apple to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-07-18,Strong job market data boosts Snap and broader market,positive,strong job market data boosts snap and broader market,0.444,0.0,0.556,0.6808,positive
+2024-07-18,Supply chain crisis forces Microsoft to halt production temporarily,negative,supply chain crisis forces microsoft to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-07-18,Industry conference features Intel presentation on market trends,neutral,industry conference features intel presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-07-18,Microsoft reports unexpected loss in core business segment,negative,microsoft reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-07-18,Adobe cuts full-year guidance citing macroeconomic headwinds,negative,adobe cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-07-18,Analysts split on Tesla outlook with mixed signals from data,neutral,analysts split on tesla outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-07-18,Microsoft reports results in line with market expectations,neutral,microsoft reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-07-18,Global recession fears mount as Amazon issues profit warning,negative,global recession fears mount as amazon issues profit warning,0.249,0.515,0.237,-0.6705,negative
+2024-07-18,Analysts upgrade Tesla to buy rating amid strong market fundamentals,positive,analysts upgrade tesla to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-07-19,"Adobe expands into new markets, investors optimistic",positive,"adobe expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-07-19,Rising inflation concerns impact Intel profit margins significantly,negative,rising inflation concerns impact intel profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-07-19,No change in Airbnb strategy following management review,neutral,no change in airbnb strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-07-19,Snap completes previously announced debt refinancing,neutral,snap completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-07-19,Snap AI division shows breakthrough performance metrics,positive,snap ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-07-20,"Federal Reserve signals rate cuts, boosting Netflix valuation",positive,"federal reserve signals rate cuts, boosting netflix valuation",0.226,0.208,0.566,0.0516,positive
+2024-07-20,"Trade tensions escalate, weighing on Netflix international sales",negative,"trade tensions escalate, weighing on netflix international sales",0.0,0.278,0.722,-0.4019,negative
+2024-07-20,Trading volume for Meta remains below average this week,neutral,trading volume for meta remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-20,Institutional investors increase stake in AMD amid bullish outlook,positive,institutional investors increase stake in amd amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-07-20,Strong consumer demand drives Apple sales to new record,positive,strong consumer demand drives apple sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-07-20,Apple holds annual shareholder meeting with no major announcements,neutral,apple holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-07-21,Industry analysts maintain hold rating on Apple stock,neutral,industry analysts maintain hold rating on apple stock,0.0,0.0,1.0,0.0,neutral
+2024-07-21,Market downturn drags Airbnb stock to six-month low,negative,market downturn drags airbnb stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-07-21,AMD announces organizational restructuring with neutral market impact,neutral,amd announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-07-21,Apple AI division shows breakthrough performance metrics,positive,apple ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-07-21,Wall Street raises price target for Meta stock,positive,wall street raises price target for meta stock,0.0,0.0,1.0,0.0,neutral
+2024-07-22,Market rally lifts Airbnb to all-time high on positive economic data,positive,market rally lifts airbnb to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-07-22,Market rally lifts NVIDIA to all-time high on positive economic data,positive,market rally lifts nvidia to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-07-22,Regulatory probe into Apple practices sends shares tumbling,negative,regulatory probe into apple practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-07-22,Institutional investors increase stake in Snap amid bullish outlook,positive,institutional investors increase stake in snap amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-07-22,Regulatory probe into Uber practices sends shares tumbling,negative,regulatory probe into uber practices sends shares tumbling,0.252,0.133,0.615,0.2878,positive
+2024-07-22,Industry analysts maintain hold rating on Adobe stock,neutral,industry analysts maintain hold rating on adobe stock,0.0,0.0,1.0,0.0,neutral
+2024-07-22,Apple suspends dividend payment amid cash flow concerns,negative,apple suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-07-22,Mixed economic signals leave Airbnb investors uncertain about direction,neutral,mixed economic signals leave airbnb investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-07-22,Intel receives regulatory approval for new product launch,positive,intel receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2024-07-23,Cybersecurity breach at Google exposes millions of customer records,negative,cybersecurity breach at google exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-07-23,Uber reports surge in subscription growth exceeding expectations,positive,uber reports surge in subscription growth exceeding expectations,0.491,0.0,0.509,0.6983,positive
+2024-07-23,Adobe CEO resigns amid governance controversy,negative,adobe ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-07-23,Google holds annual shareholder meeting with no major announcements,neutral,google holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-07-23,"Federal Reserve signals rate cuts, boosting Uber valuation",positive,"federal reserve signals rate cuts, boosting uber valuation",0.226,0.208,0.566,0.0516,positive
+2024-07-23,Market watchers note AMD trading within established range,neutral,market watchers note amd trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-07-23,Intel beats revenue and earnings estimates for fifth straight quarter,positive,intel beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-07-24,Intel suspends dividend payment amid cash flow concerns,negative,intel suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-07-24,Trading volume for Uber remains below average this week,neutral,trading volume for uber remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-24,Meta shares trade flat ahead of quarterly earnings report,neutral,meta shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-07-24,Google faces class-action lawsuit over misleading financial statements,negative,google faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2024-07-25,"Meta reports record quarterly earnings, beating analyst expectations",positive,"meta reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-07-25,Analysts downgrade Amazon citing competitive pressures and margin squeeze,negative,analysts downgrade amazon citing competitive pressures and margin squeeze,0.258,0.364,0.379,-0.34,negative
+2024-07-25,Mixed economic signals leave Microsoft investors uncertain about direction,neutral,mixed economic signals leave microsoft investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-07-25,Trading volume for Intel remains below average this week,neutral,trading volume for intel remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-25,Apple stock surges on strong revenue growth and optimistic guidance,positive,apple stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-07-25,Insider selling at Salesforce raises red flags among investors,negative,insider selling at salesforce raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-07-25,Apple opens new regional office as part of expansion plan,neutral,apple opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-07-25,AMD loses major government contract to competitor,negative,amd loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2024-07-26,Meta maintains current dividend level at board meeting,neutral,meta maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-07-26,"Tech selloff accelerates, Google drops 8% in single session",negative,"tech selloff accelerates, google drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-07-26,Market watchers note Tesla trading within established range,neutral,market watchers note tesla trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-07-26,"Netflix exceeds profit forecasts, dividend increase announced",positive,"netflix exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-07-26,Netflix announces layoffs amid slowing growth concerns,negative,netflix announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-07-27,Trading volume for AMD remains below average this week,neutral,trading volume for amd remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-27,Microsoft maintains current dividend level at board meeting,neutral,microsoft maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-07-27,"Apple exceeds profit forecasts, dividend increase announced",positive,"apple exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-07-27,Uber appoints new board member from technology sector,neutral,uber appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-07-27,NVIDIA patent filing reveals ongoing R&D investments,neutral,nvidia patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-07-27,Rising inflation concerns impact Meta profit margins significantly,negative,rising inflation concerns impact meta profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-07-28,No change in NVIDIA strategy following management review,neutral,no change in nvidia strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-07-28,NVIDIA shares trade flat ahead of quarterly earnings report,neutral,nvidia shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-07-28,Strong consumer demand drives Salesforce sales to new record,positive,strong consumer demand drives salesforce sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-07-28,Industry conference features Adobe presentation on market trends,neutral,industry conference features adobe presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-07-28,"Adobe reports record quarterly earnings, beating analyst expectations",positive,"adobe reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-07-28,Market watchers note Intel trading within established range,neutral,market watchers note intel trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-07-28,NVIDIA posts double-digit growth in cloud services revenue,positive,nvidia posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2024-07-29,Supply chain crisis forces Airbnb to halt production temporarily,negative,supply chain crisis forces airbnb to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-07-29,Market opens mixed as NVIDIA consolidates recent gains,neutral,market opens mixed as nvidia consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-07-29,No change in Tesla strategy following management review,neutral,no change in tesla strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-07-29,Netflix opens new regional office as part of expansion plan,neutral,netflix opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-07-29,Netflix files regulatory documents for routine compliance update,neutral,netflix files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-07-29,Industry conference features Airbnb presentation on market trends,neutral,industry conference features airbnb presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-07-29,Trading volume for Netflix remains below average this week,neutral,trading volume for netflix remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-07-30,Supply chain crisis forces Google to halt production temporarily,negative,supply chain crisis forces google to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-07-30,Supply chain crisis forces Adobe to halt production temporarily,negative,supply chain crisis forces adobe to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-07-30,"Meta exceeds profit forecasts, dividend increase announced",positive,"meta exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-07-30,Tesla shares trade flat ahead of quarterly earnings report,neutral,tesla shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-07-30,Interest rate hikes pressure Airbnb growth stock valuation,negative,interest rate hikes pressure airbnb growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-07-30,Apple posts double-digit growth in cloud services revenue,positive,apple posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2024-07-31,Amazon suspends dividend payment amid cash flow concerns,negative,amazon suspends dividend payment amid cash flow concerns,0.381,0.0,0.619,0.4019,positive
+2024-07-31,Market opens mixed as Amazon consolidates recent gains,neutral,market opens mixed as amazon consolidates recent gains,0.406,0.0,0.594,0.4767,positive
+2024-07-31,Analysts split on Apple outlook with mixed signals from data,neutral,analysts split on apple outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-07-31,NVIDIA opens new regional office as part of expansion plan,neutral,nvidia opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-07-31,Adobe shares trade flat ahead of quarterly earnings report,neutral,adobe shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-07-31,Amazon opens new regional office as part of expansion plan,neutral,amazon opens new regional office as part of expansion plan,0.159,0.0,0.841,0.1779,positive
+2024-07-31,Industry analysts maintain hold rating on Intel stock,neutral,industry analysts maintain hold rating on intel stock,0.0,0.0,1.0,0.0,neutral
+2024-07-31,NVIDIA beats revenue and earnings estimates for fifth straight quarter,positive,nvidia beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-08-01,Intel shares trade flat ahead of quarterly earnings report,neutral,intel shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-08-01,Intel completes previously announced debt refinancing,neutral,intel completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-08-01,Industry analysts maintain hold rating on Airbnb stock,neutral,industry analysts maintain hold rating on airbnb stock,0.0,0.0,1.0,0.0,neutral
+2024-08-01,Netflix shares jump after positive clinical trial results,positive,netflix shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-08-02,Snap announces layoffs amid slowing growth concerns,negative,snap announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-08-02,Snap announces organizational restructuring with neutral market impact,neutral,snap announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-08-02,Meta AI division shows breakthrough performance metrics,positive,meta ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-08-02,No change in AMD strategy following management review,neutral,no change in amd strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-08-02,Adobe patent filing reveals ongoing R&D investments,neutral,adobe patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-08-03,Adobe appoints new board member from technology sector,neutral,adobe appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-08-03,Intel opens new regional office as part of expansion plan,neutral,intel opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-03,No change in Netflix strategy following management review,neutral,no change in netflix strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-08-03,Google warns of supply chain disruptions affecting quarterly results,negative,google warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-08-03,Airbnb reports results in line with market expectations,neutral,airbnb reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-08-03,Wall Street raises price target for Tesla stock,positive,wall street raises price target for tesla stock,0.0,0.0,1.0,0.0,neutral
+2024-08-03,"New government contract awarded to AMD, shares rise",positive,"new government contract awarded to amd, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-08-03,Sector rotation continues with Apple moving sideways,neutral,sector rotation continues with apple moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-08-04,Microsoft faces antitrust investigation in multiple jurisdictions,negative,microsoft faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-04,Apple faces antitrust investigation in multiple jurisdictions,negative,apple faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-04,Market opens mixed as Intel consolidates recent gains,neutral,market opens mixed as intel consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-08-04,"New government contract awarded to Snap, shares rise",positive,"new government contract awarded to snap, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-08-04,Airbnb market share declines amid increased competition,negative,airbnb market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-08-04,Google named top pick by major investment bank,positive,google named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-08-04,Mixed economic signals leave Adobe investors uncertain about direction,neutral,mixed economic signals leave adobe investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-08-04,Netflix completes previously announced debt refinancing,neutral,netflix completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-08-05,"Adobe misses earnings estimates, shares plunge in after-hours trading",negative,"adobe misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2024-08-05,Industry analysts maintain hold rating on Google stock,neutral,industry analysts maintain hold rating on google stock,0.0,0.0,1.0,0.0,neutral
+2024-08-05,AMD shares trade flat ahead of quarterly earnings report,neutral,amd shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-08-05,Mixed economic signals leave Uber investors uncertain about direction,neutral,mixed economic signals leave uber investors uncertain about direction,0.0,0.344,0.656,-0.3976,negative
+2024-08-06,Market watchers note Airbnb trading within established range,neutral,market watchers note airbnb trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-08-06,Strong job market data boosts Adobe and broader market,positive,strong job market data boosts adobe and broader market,0.444,0.0,0.556,0.6808,positive
+2024-08-06,Amazon receives regulatory approval for new product launch,positive,amazon receives regulatory approval for new product launch,0.4,0.124,0.476,0.4404,positive
+2024-08-06,"Tech selloff accelerates, Amazon drops 8% in single session",negative,"tech selloff accelerates, amazon drops 8% in single session",0.175,0.0,0.825,0.1779,positive
+2024-08-06,"Amazon misses earnings estimates, shares plunge in after-hours trading",negative,"amazon misses earnings estimates, shares plunge in after-hours trading",0.264,0.399,0.338,-0.4588,negative
+2024-08-06,Mixed economic signals leave Intel investors uncertain about direction,neutral,mixed economic signals leave intel investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-08-06,Tesla reports 20% revenue increase in latest quarter,positive,tesla reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-08-07,Industry analysts maintain hold rating on Netflix stock,neutral,industry analysts maintain hold rating on netflix stock,0.0,0.0,1.0,0.0,neutral
+2024-08-07,"Federal Reserve signals rate cuts, boosting Adobe valuation",positive,"federal reserve signals rate cuts, boosting adobe valuation",0.226,0.208,0.566,0.0516,positive
+2024-08-07,Market watchers note Apple trading within established range,neutral,market watchers note apple trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-08-07,Netflix appoints new board member from technology sector,neutral,netflix appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-08-08,Uber announces organizational restructuring with neutral market impact,neutral,uber announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-08-08,Institutional investors increase stake in Salesforce amid bullish outlook,positive,institutional investors increase stake in salesforce amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-08-08,Adobe stock surges on strong revenue growth and optimistic guidance,positive,adobe stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-08-08,Uber announces major partnership deal worth billions,positive,uber announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2024-08-08,Industry analysts maintain hold rating on Salesforce stock,neutral,industry analysts maintain hold rating on salesforce stock,0.0,0.0,1.0,0.0,neutral
+2024-08-09,Mixed economic signals leave Netflix investors uncertain about direction,neutral,mixed economic signals leave netflix investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-08-09,"Meta expands into new markets, investors optimistic",positive,"meta expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-08-09,Analysts upgrade NVIDIA to buy rating amid strong market fundamentals,positive,analysts upgrade nvidia to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-08-09,Insider selling at Intel raises red flags among investors,negative,insider selling at intel raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-08-09,AMD appoints new board member from technology sector,neutral,amd appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-08-10,Adobe recalls major product line due to safety defects,negative,adobe recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-08-10,Market opens mixed as Meta consolidates recent gains,neutral,market opens mixed as meta consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-08-10,Tesla revenue falls short of expectations as demand weakens,negative,tesla revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2024-08-11,Salesforce acquires competitor in strategic growth move,positive,salesforce acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-08-11,Airbnb warns of supply chain disruptions affecting quarterly results,negative,airbnb warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-08-11,NVIDIA maintains current dividend level at board meeting,neutral,nvidia maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-08-11,Trading volume for Amazon remains below average this week,neutral,trading volume for amazon remains below average this week,0.175,0.0,0.825,0.1779,positive
+2024-08-11,"Tech selloff accelerates, NVIDIA drops 8% in single session",negative,"tech selloff accelerates, nvidia drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-08-11,Market watchers note Adobe trading within established range,neutral,market watchers note adobe trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-08-11,AMD faces antitrust investigation in multiple jurisdictions,negative,amd faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-11,Amazon acquires competitor in strategic growth move,positive,amazon acquires competitor in strategic growth move,0.425,0.0,0.575,0.4019,positive
+2024-08-12,Market rally lifts Apple to all-time high on positive economic data,positive,market rally lifts apple to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-08-12,NVIDIA completes previously announced debt refinancing,neutral,nvidia completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-08-12,Airbnb holds annual shareholder meeting with no major announcements,neutral,airbnb holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-08-12,Sector rotation continues with AMD moving sideways,neutral,sector rotation continues with amd moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-08-13,Tesla faces antitrust investigation in multiple jurisdictions,negative,tesla faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-13,Uber revenue falls short of expectations as demand weakens,negative,uber revenue falls short of expectations as demand weakens,0.155,0.328,0.518,-0.2516,negative
+2024-08-13,"Federal Reserve signals rate cuts, boosting Salesforce valuation",positive,"federal reserve signals rate cuts, boosting salesforce valuation",0.226,0.208,0.566,0.0516,positive
+2024-08-14,AMD releases annual sustainability report highlighting ESG progress,neutral,amd releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-08-14,Uber reports results in line with market expectations,neutral,uber reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-08-14,Sector rotation continues with Amazon moving sideways,neutral,sector rotation continues with amazon moving sideways,0.221,0.0,0.779,0.1779,positive
+2024-08-14,Adobe opens new regional office as part of expansion plan,neutral,adobe opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-14,Meta recalls major product line due to safety defects,negative,meta recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-08-14,Interest rate hikes pressure Uber growth stock valuation,negative,interest rate hikes pressure uber growth stock valuation,0.424,0.176,0.4,0.4754,positive
+2024-08-14,Market opens mixed as Adobe consolidates recent gains,neutral,market opens mixed as adobe consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-08-14,Meta completes previously announced debt refinancing,neutral,meta completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-08-15,Amazon reports surge in subscription growth exceeding expectations,positive,amazon reports surge in subscription growth exceeding expectations,0.59,0.0,0.41,0.7351,positive
+2024-08-15,No change in Google strategy following management review,neutral,no change in google strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-08-15,Analysts split on Snap outlook with mixed signals from data,neutral,analysts split on snap outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-15,Intel files regulatory documents for routine compliance update,neutral,intel files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-08-15,Industry conference features NVIDIA presentation on market trends,neutral,industry conference features nvidia presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-08-15,Snap reports unexpected loss in core business segment,negative,snap reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-08-16,Interest rate hikes pressure AMD growth stock valuation,negative,interest rate hikes pressure amd growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-08-16,Tesla opens new regional office as part of expansion plan,neutral,tesla opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-16,Analysts upgrade Netflix to buy rating amid strong market fundamentals,positive,analysts upgrade netflix to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-08-16,Google reports unexpected loss in core business segment,negative,google reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-08-16,Global recession fears mount as Intel issues profit warning,negative,global recession fears mount as intel issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-08-16,Meta acquires competitor in strategic growth move,positive,meta acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-08-17,Uber completes previously announced debt refinancing,neutral,uber completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-08-17,Strong consumer demand drives Adobe sales to new record,positive,strong consumer demand drives adobe sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-08-17,Snap holds annual shareholder meeting with no major announcements,neutral,snap holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-08-17,Microsoft warns of supply chain disruptions affecting quarterly results,negative,microsoft warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-08-17,"Airbnb exceeds profit forecasts, dividend increase announced",positive,"airbnb exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-08-17,Google reports results in line with market expectations,neutral,google reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-08-18,"Amazon reports record quarterly earnings, beating analyst expectations",positive,"amazon reports record quarterly earnings, beating analyst expectations",0.316,0.256,0.427,-0.0772,negative
+2024-08-18,Google opens new regional office as part of expansion plan,neutral,google opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-18,NVIDIA reports surge in subscription growth exceeding expectations,positive,nvidia reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-08-18,Apple cuts full-year guidance citing macroeconomic headwinds,negative,apple cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-08-18,Strong consumer demand drives Uber sales to new record,positive,strong consumer demand drives uber sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-08-19,Mixed economic signals leave NVIDIA investors uncertain about direction,neutral,mixed economic signals leave nvidia investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-08-19,Apple announces organizational restructuring with neutral market impact,neutral,apple announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-08-19,Supply chain crisis forces Intel to halt production temporarily,negative,supply chain crisis forces intel to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-08-19,Uber shares trade flat ahead of quarterly earnings report,neutral,uber shares trade flat ahead of quarterly earnings report,0.238,0.0,0.762,0.3597,positive
+2024-08-19,NVIDIA receives regulatory approval for new product launch,positive,nvidia receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2024-08-19,Meta opens new regional office as part of expansion plan,neutral,meta opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-19,Amazon releases annual sustainability report highlighting ESG progress,neutral,amazon releases annual sustainability report highlighting esg progress,0.429,0.0,0.571,0.5423,positive
+2024-08-19,Amazon holds annual shareholder meeting with no major announcements,neutral,amazon holds annual shareholder meeting with no major announcements,0.156,0.202,0.642,-0.128,negative
+2024-08-20,Analysts split on Meta outlook with mixed signals from data,neutral,analysts split on meta outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-20,Industry conference features Google presentation on market trends,neutral,industry conference features google presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-08-20,"Federal Reserve signals rate cuts, boosting AMD valuation",positive,"federal reserve signals rate cuts, boosting amd valuation",0.226,0.208,0.566,0.0516,positive
+2024-08-20,Sector rotation continues with Adobe moving sideways,neutral,sector rotation continues with adobe moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-08-20,Amazon beats revenue and earnings estimates for fifth straight quarter,positive,amazon beats revenue and earnings estimates for fifth straight quarter,0.421,0.0,0.579,0.4767,positive
+2024-08-20,Market rally lifts Adobe to all-time high on positive economic data,positive,market rally lifts adobe to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-08-20,Trading volume for Microsoft remains below average this week,neutral,trading volume for microsoft remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-08-20,Wall Street raises price target for Apple stock,positive,wall street raises price target for apple stock,0.0,0.0,1.0,0.0,neutral
+2024-08-21,NVIDIA appoints new board member from technology sector,neutral,nvidia appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-08-21,Airbnb patent filing reveals ongoing R&D investments,neutral,airbnb patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-08-21,Google announces organizational restructuring with neutral market impact,neutral,google announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-08-21,Snap releases annual sustainability report highlighting ESG progress,neutral,snap releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-08-22,Amazon announces organizational restructuring with neutral market impact,neutral,amazon announces organizational restructuring with neutral market impact,0.195,0.0,0.805,0.1779,positive
+2024-08-22,"Consumer confidence rises, lifting Apple retail prospects",positive,"consumer confidence rises, lifting apple retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-08-22,Tech sector boom pushes Uber shares higher,positive,tech sector boom pushes uber shares higher,0.523,0.0,0.477,0.6697,positive
+2024-08-22,Intel holds annual shareholder meeting with no major announcements,neutral,intel holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-08-22,Google appoints new board member from technology sector,neutral,google appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-08-22,Salesforce beats revenue and earnings estimates for fifth straight quarter,positive,salesforce beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-08-23,Tech sector boom pushes Meta shares higher,positive,tech sector boom pushes meta shares higher,0.51,0.0,0.49,0.6369,positive
+2024-08-23,Cybersecurity breach at Apple exposes millions of customer records,negative,cybersecurity breach at apple exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-08-23,Global recession fears mount as NVIDIA issues profit warning,negative,global recession fears mount as nvidia issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-08-23,"Uber exceeds profit forecasts, dividend increase announced",positive,"uber exceeds profit forecasts, dividend increase announced",0.639,0.0,0.361,0.7251,positive
+2024-08-23,Airbnb faces class-action lawsuit over misleading financial statements,negative,airbnb faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2024-08-24,Analysts split on Netflix outlook with mixed signals from data,neutral,analysts split on netflix outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-24,Analysts upgrade Uber to buy rating amid strong market fundamentals,positive,analysts upgrade uber to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-08-24,Apple announces major partnership deal worth billions,positive,apple announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2024-08-24,Amazon reports 20% revenue increase in latest quarter,positive,amazon reports 20% revenue increase in latest quarter,0.524,0.0,0.476,0.5423,positive
+2024-08-24,Intel reports results in line with market expectations,neutral,intel reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-08-25,Analysts split on Intel outlook with mixed signals from data,neutral,analysts split on intel outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-25,Analysts split on NVIDIA outlook with mixed signals from data,neutral,analysts split on nvidia outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-25,Salesforce recalls major product line due to safety defects,negative,salesforce recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-08-25,Market rally lifts Salesforce to all-time high on positive economic data,positive,market rally lifts salesforce to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-08-25,Market downturn drags Microsoft stock to six-month low,negative,market downturn drags microsoft stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-08-26,Tesla announces layoffs amid slowing growth concerns,negative,tesla announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-08-26,AMD suspends dividend payment amid cash flow concerns,negative,amd suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-08-26,Meta revenue falls short of expectations as demand weakens,negative,meta revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2024-08-27,Industry analysts maintain hold rating on AMD stock,neutral,industry analysts maintain hold rating on amd stock,0.0,0.0,1.0,0.0,neutral
+2024-08-27,Amazon announces layoffs amid slowing growth concerns,negative,amazon announces layoffs amid slowing growth concerns,0.346,0.28,0.374,-0.0772,negative
+2024-08-27,Snap opens new regional office as part of expansion plan,neutral,snap opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-08-28,"NVIDIA launches innovative product line, shares rally",positive,"nvidia launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-08-28,Analysts downgrade Apple citing competitive pressures and margin squeeze,negative,analysts downgrade apple citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-08-28,Tesla releases annual sustainability report highlighting ESG progress,neutral,tesla releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-08-28,"Consumer confidence rises, lifting Airbnb retail prospects",positive,"consumer confidence rises, lifting airbnb retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-08-28,Industry analysts maintain hold rating on Meta stock,neutral,industry analysts maintain hold rating on meta stock,0.0,0.0,1.0,0.0,neutral
+2024-08-28,"Amazon exceeds profit forecasts, dividend increase announced",positive,"amazon exceeds profit forecasts, dividend increase announced",0.739,0.0,0.261,0.7579,positive
+2024-08-28,Google shares trade flat ahead of quarterly earnings report,neutral,google shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-08-28,Analysts upgrade Google to buy rating amid strong market fundamentals,positive,analysts upgrade google to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-08-29,Google maintains current dividend level at board meeting,neutral,google maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-08-29,Tesla loses major government contract to competitor,negative,tesla loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2024-08-29,Adobe receives regulatory approval for new product launch,positive,adobe receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2024-08-29,"New government contract awarded to Tesla, shares rise",positive,"new government contract awarded to tesla, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-08-29,Snap faces antitrust investigation in multiple jurisdictions,negative,snap faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-29,NVIDIA announces organizational restructuring with neutral market impact,neutral,nvidia announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-08-30,Uber releases annual sustainability report highlighting ESG progress,neutral,uber releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-08-30,Snap CEO resigns amid governance controversy,negative,snap ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-08-30,Intel faces antitrust investigation in multiple jurisdictions,negative,intel faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-08-30,NVIDIA shares jump after positive clinical trial results,positive,nvidia shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-08-30,Netflix AI division shows breakthrough performance metrics,positive,netflix ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-08-30,Netflix shares trade flat ahead of quarterly earnings report,neutral,netflix shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-08-31,Analysts split on Salesforce outlook with mixed signals from data,neutral,analysts split on salesforce outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-08-31,"NVIDIA expands into new markets, investors optimistic",positive,"nvidia expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-08-31,"Consumer confidence rises, lifting Microsoft retail prospects",positive,"consumer confidence rises, lifting microsoft retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-08-31,Sector rotation continues with Salesforce moving sideways,neutral,sector rotation continues with salesforce moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-09-01,"Google expands into new markets, investors optimistic",positive,"google expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-09-01,Adobe reports surge in subscription growth exceeding expectations,positive,adobe reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-09-01,"Meta misses earnings estimates, shares plunge in after-hours trading",negative,"meta misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2024-09-01,Credit rating agency downgrades Netflix debt to junk status,negative,credit rating agency downgrades netflix debt to junk status,0.234,0.135,0.631,0.2732,positive
+2024-09-01,Analysts split on Amazon outlook with mixed signals from data,neutral,analysts split on amazon outlook with mixed signals from data,0.159,0.0,0.841,0.1779,positive
+2024-09-02,"Trade tensions escalate, weighing on Intel international sales",negative,"trade tensions escalate, weighing on intel international sales",0.0,0.278,0.722,-0.4019,negative
+2024-09-02,Market downturn drags NVIDIA stock to six-month low,negative,market downturn drags nvidia stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-09-02,Meta reports unexpected loss in core business segment,negative,meta reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-09-02,Market rally lifts Netflix to all-time high on positive economic data,positive,market rally lifts netflix to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-09-03,"Uber reports record quarterly earnings, beating analyst expectations",positive,"uber reports record quarterly earnings, beating analyst expectations",0.202,0.266,0.532,-0.1832,negative
+2024-09-03,"New government contract awarded to Apple, shares rise",positive,"new government contract awarded to apple, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-09-03,Institutional investors increase stake in Apple amid bullish outlook,positive,institutional investors increase stake in apple amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-09-03,Microsoft holds annual shareholder meeting with no major announcements,neutral,microsoft holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-09-03,Tesla appoints new board member from technology sector,neutral,tesla appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-09-03,Uber AI division shows breakthrough performance metrics,positive,uber ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-09-03,Meta holds annual shareholder meeting with no major announcements,neutral,meta holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-09-04,Snap recalls major product line due to safety defects,negative,snap recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-09-04,Tesla announces organizational restructuring with neutral market impact,neutral,tesla announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-09-04,Tesla CEO resigns amid governance controversy,negative,tesla ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-09-04,Netflix reports results in line with market expectations,neutral,netflix reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-09-04,Salesforce patent filing reveals ongoing R&D investments,neutral,salesforce patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-09-04,Airbnb releases annual sustainability report highlighting ESG progress,neutral,airbnb releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-09-04,Uber suspends dividend payment amid cash flow concerns,negative,uber suspends dividend payment amid cash flow concerns,0.246,0.0,0.754,0.3134,positive
+2024-09-05,Google suspends dividend payment amid cash flow concerns,negative,google suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-09-05,Sector rotation continues with Intel moving sideways,neutral,sector rotation continues with intel moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-09-05,Salesforce CEO resigns amid governance controversy,negative,salesforce ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-09-05,"AMD expands into new markets, investors optimistic",positive,"amd expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-09-06,Market opens mixed as Apple consolidates recent gains,neutral,market opens mixed as apple consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-09-06,Mixed economic signals leave Tesla investors uncertain about direction,neutral,mixed economic signals leave tesla investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-09-06,Google receives regulatory approval for new product launch,positive,google receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2024-09-06,"Meta launches innovative product line, shares rally",positive,"meta launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-09-06,Netflix reports 20% revenue increase in latest quarter,positive,netflix reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-09-06,Netflix maintains current dividend level at board meeting,neutral,netflix maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-09-07,Analysts upgrade Amazon to buy rating amid strong market fundamentals,positive,analysts upgrade amazon to buy rating amid strong market fundamentals,0.517,0.0,0.483,0.7579,positive
+2024-09-07,NVIDIA cuts full-year guidance citing macroeconomic headwinds,negative,nvidia cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-09-07,AMD holds annual shareholder meeting with no major announcements,neutral,amd holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-09-07,Market opens mixed as Tesla consolidates recent gains,neutral,market opens mixed as tesla consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-09-07,Salesforce faces antitrust investigation in multiple jurisdictions,negative,salesforce faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-09-08,Market rally lifts Google to all-time high on positive economic data,positive,market rally lifts google to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-09-08,Apple CEO resigns amid governance controversy,negative,apple ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-09-08,Interest rate hikes pressure Tesla growth stock valuation,negative,interest rate hikes pressure tesla growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-09-08,Meta announces layoffs amid slowing growth concerns,negative,meta announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-09-08,Intel announces organizational restructuring with neutral market impact,neutral,intel announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-09-08,Insider selling at Tesla raises red flags among investors,negative,insider selling at tesla raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-09-09,Google files regulatory documents for routine compliance update,neutral,google files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-09-09,Amazon loses major government contract to competitor,negative,amazon loses major government contract to competitor,0.189,0.256,0.556,-0.1531,negative
+2024-09-09,Google shares jump after positive clinical trial results,positive,google shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-09-09,"Tech selloff accelerates, Uber drops 8% in single session",negative,"tech selloff accelerates, uber drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-09-09,Strong job market data boosts Airbnb and broader market,positive,strong job market data boosts airbnb and broader market,0.444,0.0,0.556,0.6808,positive
+2024-09-10,Microsoft loses major government contract to competitor,negative,microsoft loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2024-09-10,"Snap expands into new markets, investors optimistic",positive,"snap expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-09-10,Microsoft market share declines amid increased competition,negative,microsoft market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-09-11,NVIDIA reports results in line with market expectations,neutral,nvidia reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-09-11,"Consumer confidence rises, lifting AMD retail prospects",positive,"consumer confidence rises, lifting amd retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-09-11,"Consumer confidence rises, lifting Netflix retail prospects",positive,"consumer confidence rises, lifting netflix retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-09-11,Meta shares jump after positive clinical trial results,positive,meta shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-09-11,Meta files regulatory documents for routine compliance update,neutral,meta files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-09-12,Analysts split on Airbnb outlook with mixed signals from data,neutral,analysts split on airbnb outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-09-12,Global recession fears mount as Snap issues profit warning,negative,global recession fears mount as snap issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-09-12,No change in Meta strategy following management review,neutral,no change in meta strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-09-12,Market watchers note Salesforce trading within established range,neutral,market watchers note salesforce trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-09-13,Airbnb reports unexpected loss in core business segment,negative,airbnb reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-09-13,Sector rotation continues with NVIDIA moving sideways,neutral,sector rotation continues with nvidia moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-09-13,Industry conference features Uber presentation on market trends,neutral,industry conference features uber presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-09-14,Credit rating agency downgrades Airbnb debt to junk status,negative,credit rating agency downgrades airbnb debt to junk status,0.234,0.135,0.631,0.2732,positive
+2024-09-14,Adobe reports 20% revenue increase in latest quarter,positive,adobe reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-09-14,Microsoft receives regulatory approval for new product launch,positive,microsoft receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2024-09-14,"New government contract awarded to Adobe, shares rise",positive,"new government contract awarded to adobe, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-09-14,AMD recalls major product line due to safety defects,negative,amd recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-09-15,Intel recalls major product line due to safety defects,negative,intel recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-09-15,Tech sector boom pushes Microsoft shares higher,positive,tech sector boom pushes microsoft shares higher,0.51,0.0,0.49,0.6369,positive
+2024-09-16,Google beats revenue and earnings estimates for fifth straight quarter,positive,google beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-09-16,Analysts upgrade Salesforce to buy rating amid strong market fundamentals,positive,analysts upgrade salesforce to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-09-16,Snap files regulatory documents for routine compliance update,neutral,snap files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-09-17,Apple files regulatory documents for routine compliance update,neutral,apple files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-09-17,Analysts upgrade Apple to buy rating amid strong market fundamentals,positive,analysts upgrade apple to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-09-17,Institutional investors increase stake in Tesla amid bullish outlook,positive,institutional investors increase stake in tesla amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-09-18,Adobe releases annual sustainability report highlighting ESG progress,neutral,adobe releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-09-18,Salesforce announces layoffs amid slowing growth concerns,negative,salesforce announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-09-18,Snap announces major partnership deal worth billions,positive,snap announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2024-09-18,Netflix revenue falls short of expectations as demand weakens,negative,netflix revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2024-09-18,"Trade tensions escalate, weighing on Amazon international sales",negative,"trade tensions escalate, weighing on amazon international sales",0.163,0.26,0.577,-0.25,negative
+2024-09-18,Uber opens new regional office as part of expansion plan,neutral,uber opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-09-19,Snap posts double-digit growth in cloud services revenue,positive,snap posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2024-09-19,"Microsoft launches innovative product line, shares rally",positive,"microsoft launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-09-19,Market opens mixed as AMD consolidates recent gains,neutral,market opens mixed as amd consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-09-20,Uber holds annual shareholder meeting with no major announcements,neutral,uber holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-09-20,Global recession fears mount as Microsoft issues profit warning,negative,global recession fears mount as microsoft issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-09-21,Rising inflation concerns impact NVIDIA profit margins significantly,negative,rising inflation concerns impact nvidia profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-09-21,Netflix market share declines amid increased competition,negative,netflix market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-09-21,Microsoft recalls major product line due to safety defects,negative,microsoft recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-09-21,Trading volume for Snap remains below average this week,neutral,trading volume for snap remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-09-21,"Consumer confidence rises, lifting Meta retail prospects",positive,"consumer confidence rises, lifting meta retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-09-22,Tesla completes previously announced debt refinancing,neutral,tesla completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-09-22,Sector rotation continues with Uber moving sideways,neutral,sector rotation continues with uber moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-09-22,Institutional investors increase stake in Airbnb amid bullish outlook,positive,institutional investors increase stake in airbnb amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-09-23,Market downturn drags Uber stock to six-month low,negative,market downturn drags uber stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-09-23,Snap cuts full-year guidance citing macroeconomic headwinds,negative,snap cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-09-23,Snap warns of supply chain disruptions affecting quarterly results,negative,snap warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-09-23,AMD reports surge in subscription growth exceeding expectations,positive,amd reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-09-24,Microsoft named top pick by major investment bank,positive,microsoft named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-09-24,Global recession fears mount as Uber issues profit warning,negative,global recession fears mount as uber issues profit warning,0.166,0.535,0.299,-0.734,negative
+2024-09-24,Wall Street raises price target for Airbnb stock,positive,wall street raises price target for airbnb stock,0.0,0.0,1.0,0.0,neutral
+2024-09-24,Netflix recalls major product line due to safety defects,negative,netflix recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-09-25,Wall Street raises price target for Amazon stock,positive,wall street raises price target for amazon stock,0.195,0.0,0.805,0.1779,positive
+2024-09-25,Uber patent filing reveals ongoing R&D investments,neutral,uber patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-09-25,Microsoft faces class-action lawsuit over misleading financial statements,negative,microsoft faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2024-09-25,Apple releases annual sustainability report highlighting ESG progress,neutral,apple releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-09-25,Tesla named top pick by major investment bank,positive,tesla named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-09-26,Tesla holds annual shareholder meeting with no major announcements,neutral,tesla holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-09-26,Analysts split on AMD outlook with mixed signals from data,neutral,analysts split on amd outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-09-27,Strong consumer demand drives Netflix sales to new record,positive,strong consumer demand drives netflix sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-09-27,Strong consumer demand drives Amazon sales to new record,positive,strong consumer demand drives amazon sales to new record,0.519,0.111,0.37,0.6705,positive
+2024-09-27,"Adobe launches innovative product line, shares rally",positive,"adobe launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-09-28,Intel warns of supply chain disruptions affecting quarterly results,negative,intel warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-09-28,Uber files regulatory documents for routine compliance update,neutral,uber files regulatory documents for routine compliance update,0.0,0.184,0.816,-0.1477,negative
+2024-09-28,Uber faces antitrust investigation in multiple jurisdictions,negative,uber faces antitrust investigation in multiple jurisdictions,0.0,0.274,0.726,-0.3102,negative
+2024-09-29,Netflix posts double-digit growth in cloud services revenue,positive,netflix posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2024-09-29,Snap stock surges on strong revenue growth and optimistic guidance,positive,snap stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-09-29,Amazon patent filing reveals ongoing R&D investments,neutral,amazon patent filing reveals ongoing rd investments,0.221,0.0,0.779,0.1779,positive
+2024-09-30,Microsoft suspends dividend payment amid cash flow concerns,negative,microsoft suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-09-30,Institutional investors increase stake in Adobe amid bullish outlook,positive,institutional investors increase stake in adobe amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-09-30,Sector rotation continues with Airbnb moving sideways,neutral,sector rotation continues with airbnb moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-09-30,Institutional investors increase stake in Meta amid bullish outlook,positive,institutional investors increase stake in meta amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-10-01,Industry conference features Tesla presentation on market trends,neutral,industry conference features tesla presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-10-01,"Federal Reserve signals rate cuts, boosting NVIDIA valuation",positive,"federal reserve signals rate cuts, boosting nvidia valuation",0.226,0.208,0.566,0.0516,positive
+2024-10-01,Airbnb appoints new board member from technology sector,neutral,airbnb appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-10-01,Strong consumer demand drives Airbnb sales to new record,positive,strong consumer demand drives airbnb sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-10-01,Insider selling at Google raises red flags among investors,negative,insider selling at google raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-10-02,Google faces antitrust investigation in multiple jurisdictions,negative,google faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-10-02,Snap appoints new board member from technology sector,neutral,snap appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-10-02,Regulatory probe into Airbnb practices sends shares tumbling,negative,regulatory probe into airbnb practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-10-02,Meta CEO resigns amid governance controversy,negative,meta ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-10-02,Salesforce announces organizational restructuring with neutral market impact,neutral,salesforce announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-10-03,Mixed economic signals leave Google investors uncertain about direction,neutral,mixed economic signals leave google investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-10-03,Netflix reports unexpected loss in core business segment,negative,netflix reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-10-03,Tech sector boom pushes Airbnb shares higher,positive,tech sector boom pushes airbnb shares higher,0.51,0.0,0.49,0.6369,positive
+2024-10-03,Tesla reports results in line with market expectations,neutral,tesla reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-10-04,Interest rate hikes pressure Snap growth stock valuation,negative,interest rate hikes pressure snap growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-10-04,Industry analysts maintain hold rating on Snap stock,neutral,industry analysts maintain hold rating on snap stock,0.0,0.0,1.0,0.0,neutral
+2024-10-04,Analysts downgrade NVIDIA citing competitive pressures and margin squeeze,negative,analysts downgrade nvidia citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-10-04,AMD files regulatory documents for routine compliance update,neutral,amd files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-10-04,No change in Microsoft strategy following management review,neutral,no change in microsoft strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-10-05,Tesla acquires competitor in strategic growth move,positive,tesla acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-10-05,Industry analysts maintain hold rating on Amazon stock,neutral,industry analysts maintain hold rating on amazon stock,0.195,0.0,0.805,0.1779,positive
+2024-10-05,Google announces layoffs amid slowing growth concerns,negative,google announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-10-06,Analysts downgrade Tesla citing competitive pressures and margin squeeze,negative,analysts downgrade tesla citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-10-06,Snap maintains current dividend level at board meeting,neutral,snap maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-10-06,Apple shares jump after positive clinical trial results,positive,apple shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-10-07,"New government contract awarded to Uber, shares rise",positive,"new government contract awarded to uber, shares rise",0.464,0.0,0.536,0.6361,positive
+2024-10-07,Market rally lifts Meta to all-time high on positive economic data,positive,market rally lifts meta to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-10-07,Industry conference features Apple presentation on market trends,neutral,industry conference features apple presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-10-07,Market watchers note Google trading within established range,neutral,market watchers note google trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-10-07,Strong job market data boosts NVIDIA and broader market,positive,strong job market data boosts nvidia and broader market,0.444,0.0,0.556,0.6808,positive
+2024-10-08,Tech sector boom pushes Adobe shares higher,positive,tech sector boom pushes adobe shares higher,0.51,0.0,0.49,0.6369,positive
+2024-10-08,Apple shares trade flat ahead of quarterly earnings report,neutral,apple shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-10-09,Rising inflation concerns impact Snap profit margins significantly,negative,rising inflation concerns impact snap profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-10-10,"New government contract awarded to Airbnb, shares rise",positive,"new government contract awarded to airbnb, shares rise",0.45,0.0,0.55,0.5994,positive
+2024-10-10,Netflix patent filing reveals ongoing R&D investments,neutral,netflix patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-10-10,"Consumer confidence rises, lifting NVIDIA retail prospects",positive,"consumer confidence rises, lifting nvidia retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-10-10,AMD patent filing reveals ongoing R&D investments,neutral,amd patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-10-11,Rising inflation concerns impact AMD profit margins significantly,negative,rising inflation concerns impact amd profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-10-11,Cybersecurity breach at Amazon exposes millions of customer records,negative,cybersecurity breach at amazon exposes millions of customer records,0.167,0.147,0.686,0.0516,positive
+2024-10-11,Rising inflation concerns impact Tesla profit margins significantly,negative,rising inflation concerns impact tesla profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-10-12,NVIDIA files regulatory documents for routine compliance update,neutral,nvidia files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-10-12,Apple faces class-action lawsuit over misleading financial statements,negative,apple faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2024-10-12,Tesla stock surges on strong revenue growth and optimistic guidance,positive,tesla stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-10-13,Airbnb acquires competitor in strategic growth move,positive,airbnb acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-10-13,Airbnb cuts full-year guidance citing macroeconomic headwinds,negative,airbnb cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-10-13,No change in Intel strategy following management review,neutral,no change in intel strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-10-14,Cybersecurity breach at Intel exposes millions of customer records,negative,cybersecurity breach at intel exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-10-14,"Airbnb launches innovative product line, shares rally",positive,"airbnb launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-10-15,Sector rotation continues with Tesla moving sideways,neutral,sector rotation continues with tesla moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-10-15,Market opens mixed as Microsoft consolidates recent gains,neutral,market opens mixed as microsoft consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-10-16,"Snap reports record quarterly earnings, beating analyst expectations",positive,"snap reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-10-17,Analysts downgrade Microsoft citing competitive pressures and margin squeeze,negative,analysts downgrade microsoft citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-10-17,Tech sector boom pushes Snap shares higher,positive,tech sector boom pushes snap shares higher,0.51,0.0,0.49,0.6369,positive
+2024-10-17,"Amazon expands into new markets, investors optimistic",positive,"amazon expands into new markets, investors optimistic",0.583,0.0,0.417,0.5574,positive
+2024-10-18,Uber warns of supply chain disruptions affecting quarterly results,negative,uber warns of supply chain disruptions affecting quarterly results,0.0,0.369,0.631,-0.4754,negative
+2024-10-18,Apple reports results in line with market expectations,neutral,apple reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-10-18,Apple maintains current dividend level at board meeting,neutral,apple maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-10-19,AMD stock surges on strong revenue growth and optimistic guidance,positive,amd stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-10-19,Credit rating agency downgrades Microsoft debt to junk status,negative,credit rating agency downgrades microsoft debt to junk status,0.234,0.135,0.631,0.2732,positive
+2024-10-19,Intel shares jump after positive clinical trial results,positive,intel shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-10-20,"Tech selloff accelerates, Apple drops 8% in single session",negative,"tech selloff accelerates, apple drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-10-20,Snap shares trade flat ahead of quarterly earnings report,neutral,snap shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-10-21,Market downturn drags Apple stock to six-month low,negative,market downturn drags apple stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-10-21,Apple revenue falls short of expectations as demand weakens,negative,apple revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2024-10-21,"Trade tensions escalate, weighing on NVIDIA international sales",negative,"trade tensions escalate, weighing on nvidia international sales",0.0,0.278,0.722,-0.4019,negative
+2024-10-22,Cybersecurity breach at Uber exposes millions of customer records,negative,cybersecurity breach at uber exposes millions of customer records,0.0,0.183,0.817,-0.2006,negative
+2024-10-22,Amazon warns of supply chain disruptions affecting quarterly results,negative,amazon warns of supply chain disruptions affecting quarterly results,0.148,0.33,0.522,-0.2732,negative
+2024-10-22,Airbnb maintains current dividend level at board meeting,neutral,airbnb maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-10-22,Uber maintains current dividend level at board meeting,neutral,uber maintains current dividend level at board meeting,0.244,0.0,0.756,0.3102,positive
+2024-10-22,Salesforce releases annual sustainability report highlighting ESG progress,neutral,salesforce releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2024-10-23,Snap suspends dividend payment amid cash flow concerns,negative,snap suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-10-23,Market watchers note Uber trading within established range,neutral,market watchers note uber trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-10-23,"Tech selloff accelerates, Adobe drops 8% in single session",negative,"tech selloff accelerates, adobe drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-10-24,Google completes previously announced debt refinancing,neutral,google completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-10-24,Snap reports 20% revenue increase in latest quarter,positive,snap reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-10-24,Airbnb suspends dividend payment amid cash flow concerns,negative,airbnb suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-10-24,Analysts upgrade Microsoft to buy rating amid strong market fundamentals,positive,analysts upgrade microsoft to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-10-25,Rising inflation concerns impact Netflix profit margins significantly,negative,rising inflation concerns impact netflix profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-10-25,Intel reports 20% revenue increase in latest quarter,positive,intel reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-10-25,Institutional investors increase stake in Intel amid bullish outlook,positive,institutional investors increase stake in intel amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2024-10-26,Analysts upgrade Intel to buy rating amid strong market fundamentals,positive,analysts upgrade intel to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-10-26,Microsoft appoints new board member from technology sector,neutral,microsoft appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-10-27,Wall Street raises price target for Google stock,positive,wall street raises price target for google stock,0.0,0.0,1.0,0.0,neutral
+2024-10-27,Strong job market data boosts Apple and broader market,positive,strong job market data boosts apple and broader market,0.444,0.0,0.556,0.6808,positive
+2024-10-27,Market rally lifts Microsoft to all-time high on positive economic data,positive,market rally lifts microsoft to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-10-28,Uber beats revenue and earnings estimates for fifth straight quarter,positive,uber beats revenue and earnings estimates for fifth straight quarter,0.315,0.0,0.685,0.3976,positive
+2024-10-28,Intel revenue falls short of expectations as demand weakens,negative,intel revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2024-10-29,Interest rate hikes pressure Microsoft growth stock valuation,negative,interest rate hikes pressure microsoft growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-10-29,Industry conference features Netflix presentation on market trends,neutral,industry conference features netflix presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-10-29,Mixed economic signals leave Apple investors uncertain about direction,neutral,mixed economic signals leave apple investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-10-29,Analysts downgrade AMD citing competitive pressures and margin squeeze,negative,analysts downgrade amd citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-10-29,"Uber expands into new markets, investors optimistic",positive,"uber expands into new markets, investors optimistic",0.456,0.0,0.544,0.4927,positive
+2024-10-29,AMD completes previously announced debt refinancing,neutral,amd completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-10-30,Sector rotation continues with Google moving sideways,neutral,sector rotation continues with google moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-10-30,AMD reports 20% revenue increase in latest quarter,positive,amd reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-10-30,Cybersecurity breach at Adobe exposes millions of customer records,negative,cybersecurity breach at adobe exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-10-31,Netflix named top pick by major investment bank,positive,netflix named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-11-01,Adobe announces organizational restructuring with neutral market impact,neutral,adobe announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-11-01,Meta stock surges on strong revenue growth and optimistic guidance,positive,meta stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-11-01,Market downturn drags AMD stock to six-month low,negative,market downturn drags amd stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-11-01,AMD beats revenue and earnings estimates for fifth straight quarter,positive,amd beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-11-02,Adobe holds annual shareholder meeting with no major announcements,neutral,adobe holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-11-02,Interest rate hikes pressure NVIDIA growth stock valuation,negative,interest rate hikes pressure nvidia growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-11-03,"AMD misses earnings estimates, shares plunge in after-hours trading",negative,"amd misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2024-11-03,Amazon stock surges on strong revenue growth and optimistic guidance,positive,amazon stock surges on strong revenue growth and optimistic guidance,0.688,0.0,0.312,0.8402,positive
+2024-11-03,Microsoft announces organizational restructuring with neutral market impact,neutral,microsoft announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2024-11-04,Adobe faces antitrust investigation in multiple jurisdictions,negative,adobe faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-11-05,Tech sector boom pushes AMD shares higher,positive,tech sector boom pushes amd shares higher,0.51,0.0,0.49,0.6369,positive
+2024-11-05,Snap patent filing reveals ongoing R&D investments,neutral,snap patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-11-05,Strong consumer demand drives AMD sales to new record,positive,strong consumer demand drives amd sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-11-05,Credit rating agency downgrades Adobe debt to junk status,negative,credit rating agency downgrades adobe debt to junk status,0.234,0.135,0.631,0.2732,positive
+2024-11-05,Uber stock surges on strong revenue growth and optimistic guidance,positive,uber stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-11-06,Supply chain crisis forces Meta to halt production temporarily,negative,supply chain crisis forces meta to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-11-06,Tesla files regulatory documents for routine compliance update,neutral,tesla files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-11-06,Apple named top pick by major investment bank,positive,apple named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-11-07,Amazon completes previously announced debt refinancing,neutral,amazon completes previously announced debt refinancing,0.236,0.208,0.556,0.0516,positive
+2024-11-07,Google reports 20% revenue increase in latest quarter,positive,google reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-11-07,Intel reports surge in subscription growth exceeding expectations,positive,intel reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-11-07,Market downturn drags Tesla stock to six-month low,negative,market downturn drags tesla stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-11-07,Mixed economic signals leave Meta investors uncertain about direction,neutral,mixed economic signals leave meta investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-11-09,Analysts upgrade Meta to buy rating amid strong market fundamentals,positive,analysts upgrade meta to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2024-11-09,Market watchers note Netflix trading within established range,neutral,market watchers note netflix trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-11-09,Uber reports unexpected loss in core business segment,negative,uber reports unexpected loss in core business segment,0.0,0.283,0.717,-0.4144,negative
+2024-11-09,No change in Apple strategy following management review,neutral,no change in apple strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-11-09,Uber shares jump after positive clinical trial results,positive,uber shares jump after positive clinical trial results,0.504,0.0,0.496,0.7264,positive
+2024-11-10,Regulatory probe into Intel practices sends shares tumbling,negative,regulatory probe into intel practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-11-10,"Trade tensions escalate, weighing on Apple international sales",negative,"trade tensions escalate, weighing on apple international sales",0.0,0.278,0.722,-0.4019,negative
+2024-11-10,NVIDIA acquires competitor in strategic growth move,positive,nvidia acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-11-10,"Intel expands into new markets, investors optimistic",positive,"intel expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-11-10,Apple completes previously announced debt refinancing,neutral,apple completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-11-11,Strong job market data boosts Netflix and broader market,positive,strong job market data boosts netflix and broader market,0.444,0.0,0.556,0.6808,positive
+2024-11-11,Salesforce warns of supply chain disruptions affecting quarterly results,negative,salesforce warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-11-11,Airbnb files regulatory documents for routine compliance update,neutral,airbnb files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-11-11,Intel posts double-digit growth in cloud services revenue,positive,intel posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2024-11-12,Meta patent filing reveals ongoing R&D investments,neutral,meta patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-11-12,Adobe files regulatory documents for routine compliance update,neutral,adobe files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-11-12,No change in Amazon strategy following management review,neutral,no change in amazon strategy following management review,0.172,0.222,0.606,-0.128,negative
+2024-11-13,Industry conference features Salesforce presentation on market trends,neutral,industry conference features salesforce presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-11-13,Salesforce completes previously announced debt refinancing,neutral,salesforce completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-11-13,Industry conference features AMD presentation on market trends,neutral,industry conference features amd presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2024-11-13,Snap shares jump after positive clinical trial results,positive,snap shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2024-11-14,Trading volume for Airbnb remains below average this week,neutral,trading volume for airbnb remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-11-14,Airbnb reports surge in subscription growth exceeding expectations,positive,airbnb reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2024-11-14,Microsoft files regulatory documents for routine compliance update,neutral,microsoft files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-11-15,Salesforce shares trade flat ahead of quarterly earnings report,neutral,salesforce shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2024-11-15,Supply chain crisis forces Netflix to halt production temporarily,negative,supply chain crisis forces netflix to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2024-11-15,Snap market share declines amid increased competition,negative,snap market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-11-16,"Netflix launches innovative product line, shares rally",positive,"netflix launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-11-16,Microsoft reports 20% revenue increase in latest quarter,positive,microsoft reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-11-17,Apple beats revenue and earnings estimates for fifth straight quarter,positive,apple beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-11-18,Market watchers note Microsoft trading within established range,neutral,market watchers note microsoft trading within established range,0.0,0.0,1.0,0.0,neutral
+2024-11-18,Regulatory probe into Netflix practices sends shares tumbling,negative,regulatory probe into netflix practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-11-18,Intel reports unexpected loss in core business segment,negative,intel reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2024-11-19,Intel appoints new board member from technology sector,neutral,intel appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2024-11-19,Credit rating agency downgrades Meta debt to junk status,negative,credit rating agency downgrades meta debt to junk status,0.234,0.135,0.631,0.2732,positive
+2024-11-19,Apple patent filing reveals ongoing R&D investments,neutral,apple patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-11-20,Regulatory probe into NVIDIA practices sends shares tumbling,negative,regulatory probe into nvidia practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-11-22,NVIDIA faces antitrust investigation in multiple jurisdictions,negative,nvidia faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-11-22,Mixed economic signals leave Amazon investors uncertain about direction,neutral,mixed economic signals leave amazon investors uncertain about direction,0.153,0.306,0.541,-0.1779,negative
+2024-11-22,Google recalls major product line due to safety defects,negative,google recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-11-22,NVIDIA holds annual shareholder meeting with no major announcements,neutral,nvidia holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2024-11-22,Amazon appoints new board member from technology sector,neutral,amazon appoints new board member from technology sector,0.195,0.0,0.805,0.1779,positive
+2024-11-23,Adobe beats revenue and earnings estimates for fifth straight quarter,positive,adobe beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-11-23,Market rally lifts Intel to all-time high on positive economic data,positive,market rally lifts intel to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2024-11-24,Google cuts full-year guidance citing macroeconomic headwinds,negative,google cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-11-24,Tesla maintains current dividend level at board meeting,neutral,tesla maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2024-11-24,Global recession fears mount as AMD issues profit warning,negative,global recession fears mount as amd issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-11-25,Cybersecurity breach at Meta exposes millions of customer records,negative,cybersecurity breach at meta exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-11-25,Netflix beats revenue and earnings estimates for fifth straight quarter,positive,netflix beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-11-25,Netflix faces antitrust investigation in multiple jurisdictions,negative,netflix faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2024-11-25,"Consumer confidence rises, lifting Snap retail prospects",positive,"consumer confidence rises, lifting snap retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-11-25,Salesforce reports results in line with market expectations,neutral,salesforce reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2024-11-26,"AMD reports record quarterly earnings, beating analyst expectations",positive,"amd reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-11-26,Industry conference features Amazon presentation on market trends,neutral,industry conference features amazon presentation on market trends,0.195,0.0,0.805,0.1779,positive
+2024-11-27,"Microsoft exceeds profit forecasts, dividend increase announced",positive,"microsoft exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-11-28,Market downturn drags Adobe stock to six-month low,negative,market downturn drags adobe stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-11-28,Wall Street raises price target for Netflix stock,positive,wall street raises price target for netflix stock,0.0,0.0,1.0,0.0,neutral
+2024-11-28,Salesforce files regulatory documents for routine compliance update,neutral,salesforce files regulatory documents for routine compliance update,0.0,0.157,0.843,-0.0772,negative
+2024-11-29,Global recession fears mount as Tesla issues profit warning,negative,global recession fears mount as tesla issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2024-11-29,Trading volume for Tesla remains below average this week,neutral,trading volume for tesla remains below average this week,0.0,0.0,1.0,0.0,neutral
+2024-11-30,"Tesla expands into new markets, investors optimistic",positive,"tesla expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-11-30,Salesforce reports 20% revenue increase in latest quarter,positive,salesforce reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-11-30,Rising inflation concerns impact Airbnb profit margins significantly,negative,rising inflation concerns impact airbnb profit margins significantly,0.238,0.19,0.571,0.128,positive
+2024-12-01,Analysts downgrade Salesforce citing competitive pressures and margin squeeze,negative,analysts downgrade salesforce citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-12-01,Apple market share declines amid increased competition,negative,apple market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-12-02,Intel market share declines amid increased competition,negative,intel market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-12-02,Strong consumer demand drives NVIDIA sales to new record,positive,strong consumer demand drives nvidia sales to new record,0.414,0.117,0.469,0.5859,positive
+2024-12-02,No change in Adobe strategy following management review,neutral,no change in adobe strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-12-03,Sector rotation continues with Microsoft moving sideways,neutral,sector rotation continues with microsoft moving sideways,0.0,0.0,1.0,0.0,neutral
+2024-12-03,AMD announces layoffs amid slowing growth concerns,negative,amd announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2024-12-05,"Trade tensions escalate, weighing on Microsoft international sales",negative,"trade tensions escalate, weighing on microsoft international sales",0.0,0.278,0.722,-0.4019,negative
+2024-12-05,Netflix announces major partnership deal worth billions,positive,netflix announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2024-12-06,Meta beats revenue and earnings estimates for fifth straight quarter,positive,meta beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2024-12-07,Salesforce cuts full-year guidance citing macroeconomic headwinds,negative,salesforce cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2024-12-07,Industry analysts maintain hold rating on NVIDIA stock,neutral,industry analysts maintain hold rating on nvidia stock,0.0,0.0,1.0,0.0,neutral
+2024-12-07,Market opens mixed as Uber consolidates recent gains,neutral,market opens mixed as uber consolidates recent gains,0.276,0.0,0.724,0.3947,positive
+2024-12-08,Insider selling at Snap raises red flags among investors,negative,insider selling at snap raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-12-08,No change in Uber strategy following management review,neutral,no change in uber strategy following management review,0.0,0.239,0.761,-0.296,negative
+2024-12-09,Analysts split on Microsoft outlook with mixed signals from data,neutral,analysts split on microsoft outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2024-12-09,Airbnb CEO resigns amid governance controversy,negative,airbnb ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-12-10,Regulatory probe into Meta practices sends shares tumbling,negative,regulatory probe into meta practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-12-10,Market watchers note Amazon trading within established range,neutral,market watchers note amazon trading within established range,0.195,0.0,0.805,0.1779,positive
+2024-12-10,Cybersecurity breach at Netflix exposes millions of customer records,negative,cybersecurity breach at netflix exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2024-12-10,Market opens mixed as Airbnb consolidates recent gains,neutral,market opens mixed as airbnb consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-12-10,"Apple reports record quarterly earnings, beating analyst expectations",positive,"apple reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-12-10,Netflix suspends dividend payment amid cash flow concerns,negative,netflix suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-12-12,"Consumer confidence rises, lifting Google retail prospects",positive,"consumer confidence rises, lifting google retail prospects",0.524,0.0,0.476,0.6705,positive
+2024-12-12,Intel patent filing reveals ongoing R&D investments,neutral,intel patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-12-12,"Tech selloff accelerates, Netflix drops 8% in single session",negative,"tech selloff accelerates, netflix drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2024-12-13,"Airbnb expands into new markets, investors optimistic",positive,"airbnb expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2024-12-13,Apple reports 20% revenue increase in latest quarter,positive,apple reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2024-12-13,AMD opens new regional office as part of expansion plan,neutral,amd opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2024-12-13,Salesforce faces class-action lawsuit over misleading financial statements,negative,salesforce faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2024-12-14,Airbnb completes previously announced debt refinancing,neutral,airbnb completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-12-15,Meta named top pick by major investment bank,positive,meta named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-12-16,Microsoft completes previously announced debt refinancing,neutral,microsoft completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2024-12-16,"Adobe exceeds profit forecasts, dividend increase announced",positive,"adobe exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-12-16,Wall Street raises price target for Microsoft stock,positive,wall street raises price target for microsoft stock,0.0,0.0,1.0,0.0,neutral
+2024-12-16,Adobe loses major government contract to competitor,negative,adobe loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2024-12-17,Microsoft acquires competitor in strategic growth move,positive,microsoft acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2024-12-18,Analysts downgrade Meta citing competitive pressures and margin squeeze,negative,analysts downgrade meta citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-12-18,NVIDIA market share declines amid increased competition,negative,nvidia market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-12-19,Interest rate hikes pressure Apple growth stock valuation,negative,interest rate hikes pressure apple growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-12-19,Meta warns of supply chain disruptions affecting quarterly results,negative,meta warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2024-12-20,Insider selling at Microsoft raises red flags among investors,negative,insider selling at microsoft raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2024-12-20,Interest rate hikes pressure Netflix growth stock valuation,negative,interest rate hikes pressure netflix growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2024-12-20,Wall Street raises price target for Adobe stock,positive,wall street raises price target for adobe stock,0.0,0.0,1.0,0.0,neutral
+2024-12-20,"Apple launches innovative product line, shares rally",positive,"apple launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2024-12-21,Netflix CEO resigns amid governance controversy,negative,netflix ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2024-12-21,Credit rating agency downgrades Uber debt to junk status,negative,credit rating agency downgrades uber debt to junk status,0.228,0.157,0.614,0.204,positive
+2024-12-21,Wall Street raises price target for NVIDIA stock,positive,wall street raises price target for nvidia stock,0.0,0.0,1.0,0.0,neutral
+2024-12-21,"Amazon launches innovative product line, shares rally",positive,"amazon launches innovative product line, shares rally",0.766,0.0,0.234,0.8316,positive
+2024-12-22,Adobe market share declines amid increased competition,negative,adobe market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-12-22,Market opens mixed as Google consolidates recent gains,neutral,market opens mixed as google consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-12-22,Airbnb recalls major product line due to safety defects,negative,airbnb recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-12-23,Google patent filing reveals ongoing R&D investments,neutral,google patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2024-12-23,NVIDIA recalls major product line due to safety defects,negative,nvidia recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2024-12-24,Amazon files regulatory documents for routine compliance update,neutral,amazon files regulatory documents for routine compliance update,0.189,0.144,0.667,0.1027,positive
+2024-12-24,Salesforce suspends dividend payment amid cash flow concerns,negative,salesforce suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2024-12-25,Regulatory probe into Snap practices sends shares tumbling,negative,regulatory probe into snap practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2024-12-26,Analysts downgrade Adobe citing competitive pressures and margin squeeze,negative,analysts downgrade adobe citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2024-12-26,Snap named top pick by major investment bank,positive,snap named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2024-12-26,Mixed economic signals leave Snap investors uncertain about direction,neutral,mixed economic signals leave snap investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2024-12-27,Industry analysts maintain hold rating on Tesla stock,neutral,industry analysts maintain hold rating on tesla stock,0.0,0.0,1.0,0.0,neutral
+2024-12-28,"Airbnb reports record quarterly earnings, beating analyst expectations",positive,"airbnb reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2024-12-29,Microsoft AI division shows breakthrough performance metrics,positive,microsoft ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2024-12-29,Market opens mixed as Netflix consolidates recent gains,neutral,market opens mixed as netflix consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2024-12-30,Market downturn drags Salesforce stock to six-month low,negative,market downturn drags salesforce stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2024-12-30,Netflix stock surges on strong revenue growth and optimistic guidance,positive,netflix stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2024-12-30,"Federal Reserve signals rate cuts, boosting Microsoft valuation",positive,"federal reserve signals rate cuts, boosting microsoft valuation",0.226,0.208,0.566,0.0516,positive
+2024-12-30,Meta market share declines amid increased competition,negative,meta market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2024-12-30,"Intel exceeds profit forecasts, dividend increase announced",positive,"intel exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2024-12-31,Airbnb AI division shows breakthrough performance metrics,positive,airbnb ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-01-01,"Federal Reserve signals rate cuts, boosting Amazon valuation",positive,"federal reserve signals rate cuts, boosting amazon valuation",0.363,0.195,0.442,0.2263,positive
+2025-01-01,Microsoft stock surges on strong revenue growth and optimistic guidance,positive,microsoft stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2025-01-02,Snap acquires competitor in strategic growth move,positive,snap acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-01-02,Apple loses major government contract to competitor,negative,apple loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-01-03,Adobe maintains current dividend level at board meeting,neutral,adobe maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2025-01-03,NVIDIA AI division shows breakthrough performance metrics,positive,nvidia ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-01-03,NVIDIA loses major government contract to competitor,negative,nvidia loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-01-03,Snap reports surge in subscription growth exceeding expectations,positive,snap reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-01-04,Amazon revenue falls short of expectations as demand weakens,negative,amazon revenue falls short of expectations as demand weakens,0.267,0.317,0.417,-0.1531,negative
+2025-01-04,Snap receives regulatory approval for new product launch,positive,snap receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-01-05,NVIDIA revenue falls short of expectations as demand weakens,negative,nvidia revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2025-01-05,Amazon faces antitrust investigation in multiple jurisdictions,negative,amazon faces antitrust investigation in multiple jurisdictions,0.195,0.23,0.575,-0.0772,negative
+2025-01-05,"AMD launches innovative product line, shares rally",positive,"amd launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2025-01-05,Uber announces layoffs amid slowing growth concerns,negative,uber announces layoffs amid slowing growth concerns,0.195,0.319,0.486,-0.3134,negative
+2025-01-06,"Consumer confidence rises, lifting Uber retail prospects",positive,"consumer confidence rises, lifting uber retail prospects",0.536,0.0,0.464,0.6983,positive
+2025-01-06,"Trade tensions escalate, weighing on Adobe international sales",negative,"trade tensions escalate, weighing on adobe international sales",0.0,0.278,0.722,-0.4019,negative
+2025-01-06,Cybersecurity breach at NVIDIA exposes millions of customer records,negative,cybersecurity breach at nvidia exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-01-06,AMD maintains current dividend level at board meeting,neutral,amd maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2025-01-07,Insider selling at Uber raises red flags among investors,negative,insider selling at uber raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-01-07,Amazon announces major partnership deal worth billions,positive,amazon announces major partnership deal worth billions,0.436,0.0,0.564,0.4336,positive
+2025-01-09,Amazon market share declines amid increased competition,negative,amazon market share declines amid increased competition,0.6,0.0,0.4,0.6124,positive
+2025-01-10,Institutional investors increase stake in Uber amid bullish outlook,positive,institutional investors increase stake in uber amid bullish outlook,0.465,0.0,0.535,0.7251,positive
+2025-01-10,"Trade tensions escalate, weighing on AMD international sales",negative,"trade tensions escalate, weighing on amd international sales",0.0,0.278,0.722,-0.4019,negative
+2025-01-11,Tesla suspends dividend payment amid cash flow concerns,negative,tesla suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2025-01-12,Salesforce maintains current dividend level at board meeting,neutral,salesforce maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2025-01-12,Supply chain crisis forces Tesla to halt production temporarily,negative,supply chain crisis forces tesla to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2025-01-12,Adobe faces class-action lawsuit over misleading financial statements,negative,adobe faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-01-12,Supply chain crisis forces AMD to halt production temporarily,negative,supply chain crisis forces amd to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2025-01-13,"Snap exceeds profit forecasts, dividend increase announced",positive,"snap exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-01-13,AMD announces major partnership deal worth billions,positive,amd announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-01-14,Uber recalls major product line due to safety defects,negative,uber recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2025-01-14,"Google exceeds profit forecasts, dividend increase announced",positive,"google exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-01-14,Salesforce opens new regional office as part of expansion plan,neutral,salesforce opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2025-01-14,Global recession fears mount as Salesforce issues profit warning,negative,global recession fears mount as salesforce issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2025-01-15,"NVIDIA exceeds profit forecasts, dividend increase announced",positive,"nvidia exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-01-15,Market watchers note Meta trading within established range,neutral,market watchers note meta trading within established range,0.0,0.0,1.0,0.0,neutral
+2025-01-15,Sector rotation continues with Netflix moving sideways,neutral,sector rotation continues with netflix moving sideways,0.0,0.0,1.0,0.0,neutral
+2025-01-16,Adobe AI division shows breakthrough performance metrics,positive,adobe ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-01-16,Rising inflation concerns impact Amazon profit margins significantly,negative,rising inflation concerns impact amazon profit margins significantly,0.375,0.179,0.446,0.296,positive
+2025-01-17,Salesforce announces major partnership deal worth billions,positive,salesforce announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-01-17,"Consumer confidence rises, lifting Tesla retail prospects",positive,"consumer confidence rises, lifting tesla retail prospects",0.524,0.0,0.476,0.6705,positive
+2025-01-18,Credit rating agency downgrades Apple debt to junk status,negative,credit rating agency downgrades apple debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-01-19,Tech sector boom pushes Tesla shares higher,positive,tech sector boom pushes tesla shares higher,0.51,0.0,0.49,0.6369,positive
+2025-01-19,Meta suspends dividend payment amid cash flow concerns,negative,meta suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2025-01-20,Meta receives regulatory approval for new product launch,positive,meta receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-01-20,"Microsoft expands into new markets, investors optimistic",positive,"microsoft expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2025-01-20,Regulatory probe into Amazon practices sends shares tumbling,negative,regulatory probe into amazon practices sends shares tumbling,0.382,0.127,0.49,0.3818,positive
+2025-01-20,AMD posts double-digit growth in cloud services revenue,positive,amd posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-01-21,Tesla beats revenue and earnings estimates for fifth straight quarter,positive,tesla beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2025-01-21,Tesla warns of supply chain disruptions affecting quarterly results,negative,tesla warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-01-21,Insider selling at Apple raises red flags among investors,negative,insider selling at apple raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-01-21,Strong consumer demand drives Snap sales to new record,positive,strong consumer demand drives snap sales to new record,0.414,0.117,0.469,0.5859,positive
+2025-01-22,Meta reports surge in subscription growth exceeding expectations,positive,meta reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-01-23,Airbnb posts double-digit growth in cloud services revenue,positive,airbnb posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-01-23,"New government contract awarded to Meta, shares rise",positive,"new government contract awarded to meta, shares rise",0.45,0.0,0.55,0.5994,positive
+2025-01-24,Snap loses major government contract to competitor,negative,snap loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-01-25,"Snap misses earnings estimates, shares plunge in after-hours trading",negative,"snap misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-01-26,Tesla receives regulatory approval for new product launch,positive,tesla receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-01-27,Industry analysts maintain hold rating on Uber stock,neutral,industry analysts maintain hold rating on uber stock,0.0,0.0,1.0,0.0,neutral
+2025-01-27,NVIDIA CEO resigns amid governance controversy,negative,nvidia ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2025-01-27,"Consumer confidence rises, lifting Adobe retail prospects",positive,"consumer confidence rises, lifting adobe retail prospects",0.524,0.0,0.476,0.6705,positive
+2025-01-27,NVIDIA warns of supply chain disruptions affecting quarterly results,negative,nvidia warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-01-27,"Trade tensions escalate, weighing on Salesforce international sales",negative,"trade tensions escalate, weighing on salesforce international sales",0.0,0.278,0.722,-0.4019,negative
+2025-01-28,Industry conference features Meta presentation on market trends,neutral,industry conference features meta presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2025-01-29,Apple reports surge in subscription growth exceeding expectations,positive,apple reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-01-29,"Google reports record quarterly earnings, beating analyst expectations",positive,"google reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-01-29,Mixed economic signals leave AMD investors uncertain about direction,neutral,mixed economic signals leave amd investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2025-01-29,Trading volume for Apple remains below average this week,neutral,trading volume for apple remains below average this week,0.0,0.0,1.0,0.0,neutral
+2025-01-30,Market watchers note NVIDIA trading within established range,neutral,market watchers note nvidia trading within established range,0.0,0.0,1.0,0.0,neutral
+2025-01-30,Rising inflation concerns impact Uber profit margins significantly,negative,rising inflation concerns impact uber profit margins significantly,0.259,0.185,0.556,0.2006,positive
+2025-01-30,Adobe warns of supply chain disruptions affecting quarterly results,negative,adobe warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-01-31,Meta reports 20% revenue increase in latest quarter,positive,meta reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2025-01-31,"Tech selloff accelerates, Microsoft drops 8% in single session",negative,"tech selloff accelerates, microsoft drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-02-01,Strong consumer demand drives Google sales to new record,positive,strong consumer demand drives google sales to new record,0.414,0.117,0.469,0.5859,positive
+2025-02-01,Regulatory probe into Google practices sends shares tumbling,negative,regulatory probe into google practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2025-02-02,"New government contract awarded to Amazon, shares rise",positive,"new government contract awarded to amazon, shares rise",0.569,0.0,0.431,0.6808,positive
+2025-02-03,"Consumer confidence rises, lifting Salesforce retail prospects",positive,"consumer confidence rises, lifting salesforce retail prospects",0.524,0.0,0.476,0.6705,positive
+2025-02-03,Intel releases annual sustainability report highlighting ESG progress,neutral,intel releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2025-02-03,Adobe completes previously announced debt refinancing,neutral,adobe completes previously announced debt refinancing,0.0,0.231,0.769,-0.128,negative
+2025-02-04,Market opens mixed as Snap consolidates recent gains,neutral,market opens mixed as snap consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2025-02-04,"Tesla reports record quarterly earnings, beating analyst expectations",positive,"tesla reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-02-04,No change in Salesforce strategy following management review,neutral,no change in salesforce strategy following management review,0.0,0.239,0.761,-0.296,negative
+2025-02-04,Microsoft shares jump after positive clinical trial results,positive,microsoft shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-02-05,"NVIDIA reports record quarterly earnings, beating analyst expectations",positive,"nvidia reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-02-05,Meta releases annual sustainability report highlighting ESG progress,neutral,meta releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2025-02-05,Analysts split on Google outlook with mixed signals from data,neutral,analysts split on google outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2025-02-06,Salesforce loses major government contract to competitor,negative,salesforce loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-02-07,"Google launches innovative product line, shares rally",positive,"google launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2025-02-10,Meta appoints new board member from technology sector,neutral,meta appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2025-02-11,Tesla AI division shows breakthrough performance metrics,positive,tesla ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-02-11,Airbnb reports 20% revenue increase in latest quarter,positive,airbnb reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2025-02-11,Strong job market data boosts Google and broader market,positive,strong job market data boosts google and broader market,0.444,0.0,0.556,0.6808,positive
+2025-02-12,"New government contract awarded to Google, shares rise",positive,"new government contract awarded to google, shares rise",0.45,0.0,0.55,0.5994,positive
+2025-02-12,NVIDIA reports 20% revenue increase in latest quarter,positive,nvidia reports 20% revenue increase in latest quarter,0.388,0.0,0.612,0.4215,positive
+2025-02-12,Microsoft CEO resigns amid governance controversy,negative,microsoft ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2025-02-12,Analysts upgrade Snap to buy rating amid strong market fundamentals,positive,analysts upgrade snap to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2025-02-13,Market rally lifts Amazon to all-time high on positive economic data,positive,market rally lifts amazon to all-time high on positive economic data,0.509,0.0,0.491,0.8074,positive
+2025-02-14,Meta loses major government contract to competitor,negative,meta loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-02-15,"New government contract awarded to Microsoft, shares rise",positive,"new government contract awarded to microsoft, shares rise",0.45,0.0,0.55,0.5994,positive
+2025-02-17,Intel CEO resigns amid governance controversy,negative,intel ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2025-02-17,Microsoft opens new regional office as part of expansion plan,neutral,microsoft opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2025-02-18,Uber posts double-digit growth in cloud services revenue,positive,uber posts double-digit growth in cloud services revenue,0.385,0.0,0.615,0.4144,positive
+2025-02-18,"Federal Reserve signals rate cuts, boosting Apple valuation",positive,"federal reserve signals rate cuts, boosting apple valuation",0.226,0.208,0.566,0.0516,positive
+2025-02-18,"Tech selloff accelerates, Intel drops 8% in single session",negative,"tech selloff accelerates, intel drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-02-19,Trading volume for Adobe remains below average this week,neutral,trading volume for adobe remains below average this week,0.0,0.0,1.0,0.0,neutral
+2025-02-19,Uber acquires competitor in strategic growth move,positive,uber acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-02-20,"Salesforce expands into new markets, investors optimistic",positive,"salesforce expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2025-02-21,"Apple misses earnings estimates, shares plunge in after-hours trading",negative,"apple misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-02-22,Salesforce revenue falls short of expectations as demand weakens,negative,salesforce revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2025-02-23,Microsoft shares trade flat ahead of quarterly earnings report,neutral,microsoft shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2025-02-23,Google releases annual sustainability report highlighting ESG progress,neutral,google releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2025-02-24,"Tech selloff accelerates, Airbnb drops 8% in single session",negative,"tech selloff accelerates, airbnb drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-02-24,Industry conference features Snap presentation on market trends,neutral,industry conference features snap presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2025-02-25,"Federal Reserve signals rate cuts, boosting Snap valuation",positive,"federal reserve signals rate cuts, boosting snap valuation",0.226,0.208,0.566,0.0516,positive
+2025-02-26,"Trade tensions escalate, weighing on Tesla international sales",negative,"trade tensions escalate, weighing on tesla international sales",0.0,0.278,0.722,-0.4019,negative
+2025-02-27,Credit rating agency downgrades Snap debt to junk status,negative,credit rating agency downgrades snap debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-02-27,Adobe shares jump after positive clinical trial results,positive,adobe shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-02-27,Market watchers note Snap trading within established range,neutral,market watchers note snap trading within established range,0.0,0.0,1.0,0.0,neutral
+2025-02-27,Airbnb shares jump after positive clinical trial results,positive,airbnb shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-02-28,Intel named top pick by major investment bank,positive,intel named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2025-02-28,Tech sector boom pushes Netflix shares higher,positive,tech sector boom pushes netflix shares higher,0.51,0.0,0.49,0.6369,positive
+2025-03-01,Market opens mixed as Salesforce consolidates recent gains,neutral,market opens mixed as salesforce consolidates recent gains,0.255,0.0,0.745,0.34,positive
+2025-03-01,Tesla reports unexpected loss in core business segment,negative,tesla reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-03-02,Global recession fears mount as Airbnb issues profit warning,negative,global recession fears mount as airbnb issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2025-03-02,Insider selling at Netflix raises red flags among investors,negative,insider selling at netflix raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-03-04,Credit rating agency downgrades Intel debt to junk status,negative,credit rating agency downgrades intel debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-03-05,Snap revenue falls short of expectations as demand weakens,negative,snap revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2025-03-05,Rising inflation concerns impact Apple profit margins significantly,negative,rising inflation concerns impact apple profit margins significantly,0.238,0.19,0.571,0.128,positive
+2025-03-06,Amazon recalls major product line due to safety defects,negative,amazon recalls major product line due to safety defects,0.341,0.205,0.455,0.2023,positive
+2025-03-07,Analysts downgrade Netflix citing competitive pressures and margin squeeze,negative,analysts downgrade netflix citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2025-03-07,Credit rating agency downgrades AMD debt to junk status,negative,credit rating agency downgrades amd debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-03-07,Microsoft releases annual sustainability report highlighting ESG progress,neutral,microsoft releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2025-03-10,Analysts split on Uber outlook with mixed signals from data,neutral,analysts split on uber outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2025-03-10,"Apple expands into new markets, investors optimistic",positive,"apple expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2025-03-10,Global recession fears mount as Meta issues profit warning,negative,global recession fears mount as meta issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2025-03-10,Mixed economic signals leave Salesforce investors uncertain about direction,neutral,mixed economic signals leave salesforce investors uncertain about direction,0.0,0.327,0.673,-0.34,negative
+2025-03-12,Cybersecurity breach at AMD exposes millions of customer records,negative,cybersecurity breach at amd exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-03-13,Apple announces layoffs amid slowing growth concerns,negative,apple announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2025-03-13,Insider selling at NVIDIA raises red flags among investors,negative,insider selling at nvidia raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-03-13,Market rally lifts Snap to all-time high on positive economic data,positive,market rally lifts snap to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2025-03-13,"Federal Reserve signals rate cuts, boosting Google valuation",positive,"federal reserve signals rate cuts, boosting google valuation",0.226,0.208,0.566,0.0516,positive
+2025-03-14,NVIDIA stock surges on strong revenue growth and optimistic guidance,positive,nvidia stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2025-03-16,Industry conference features Microsoft presentation on market trends,neutral,industry conference features microsoft presentation on market trends,0.0,0.0,1.0,0.0,neutral
+2025-03-16,Apple acquires competitor in strategic growth move,positive,apple acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-03-16,AMD reports results in line with market expectations,neutral,amd reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2025-03-16,"New government contract awarded to NVIDIA, shares rise",positive,"new government contract awarded to nvidia, shares rise",0.45,0.0,0.55,0.5994,positive
+2025-03-17,Meta posts double-digit growth in cloud services revenue,positive,meta posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-03-19,Netflix cuts full-year guidance citing macroeconomic headwinds,negative,netflix cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2025-03-19,Market downturn drags Google stock to six-month low,negative,market downturn drags google stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2025-03-20,Microsoft patent filing reveals ongoing R&D investments,neutral,microsoft patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2025-03-21,Amazon shares trade flat ahead of quarterly earnings report,neutral,amazon shares trade flat ahead of quarterly earnings report,0.358,0.0,0.642,0.4404,positive
+2025-03-21,Airbnb opens new regional office as part of expansion plan,neutral,airbnb opens new regional office as part of expansion plan,0.0,0.0,1.0,0.0,neutral
+2025-03-22,Credit rating agency downgrades Google debt to junk status,negative,credit rating agency downgrades google debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-03-22,Google AI division shows breakthrough performance metrics,positive,google ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-03-23,Sector rotation continues with Snap moving sideways,neutral,sector rotation continues with snap moving sideways,0.0,0.0,1.0,0.0,neutral
+2025-03-23,Microsoft cuts full-year guidance citing macroeconomic headwinds,negative,microsoft cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2025-03-27,Snap faces class-action lawsuit over misleading financial statements,negative,snap faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-03-27,Tesla market share declines amid increased competition,negative,tesla market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2025-03-28,Rising inflation concerns impact Salesforce profit margins significantly,negative,rising inflation concerns impact salesforce profit margins significantly,0.238,0.19,0.571,0.128,positive
+2025-03-28,Strong job market data boosts Intel and broader market,positive,strong job market data boosts intel and broader market,0.444,0.0,0.556,0.6808,positive
+2025-03-29,Airbnb announces organizational restructuring with neutral market impact,neutral,airbnb announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2025-03-30,Google posts double-digit growth in cloud services revenue,positive,google posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-03-31,"Trade tensions escalate, weighing on Meta international sales",negative,"trade tensions escalate, weighing on meta international sales",0.0,0.278,0.722,-0.4019,negative
+2025-03-31,Regulatory probe into Adobe practices sends shares tumbling,negative,regulatory probe into adobe practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2025-03-31,Snap reports results in line with market expectations,neutral,snap reports results in line with market expectations,0.0,0.0,1.0,0.0,neutral
+2025-04-01,"Netflix expands into new markets, investors optimistic",positive,"netflix expands into new markets, investors optimistic",0.438,0.0,0.562,0.4404,positive
+2025-04-03,Analysts upgrade AMD to buy rating amid strong market fundamentals,positive,analysts upgrade amd to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2025-04-03,Tesla faces class-action lawsuit over misleading financial statements,negative,tesla faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-04-04,NVIDIA announces major partnership deal worth billions,positive,nvidia announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-04-04,Strong consumer demand drives Microsoft sales to new record,positive,strong consumer demand drives microsoft sales to new record,0.414,0.117,0.469,0.5859,positive
+2025-04-08,Microsoft beats revenue and earnings estimates for fifth straight quarter,positive,microsoft beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2025-04-09,AMD named top pick by major investment bank,positive,amd named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2025-04-10,Institutional investors increase stake in Google amid bullish outlook,positive,institutional investors increase stake in google amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2025-04-11,"Salesforce launches innovative product line, shares rally",positive,"salesforce launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2025-04-12,Supply chain crisis forces Snap to halt production temporarily,negative,supply chain crisis forces snap to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2025-04-12,Tech sector boom pushes Salesforce shares higher,positive,tech sector boom pushes salesforce shares higher,0.51,0.0,0.49,0.6369,positive
+2025-04-13,Apple reports unexpected loss in core business segment,negative,apple reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-04-14,Market rally lifts Uber to all-time high on positive economic data,positive,market rally lifts uber to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2025-04-15,Tech sector boom pushes Google shares higher,positive,tech sector boom pushes google shares higher,0.51,0.0,0.49,0.6369,positive
+2025-04-15,Salesforce named top pick by major investment bank,positive,salesforce named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2025-04-17,Trading volume for Google remains below average this week,neutral,trading volume for google remains below average this week,0.0,0.0,1.0,0.0,neutral
+2025-04-18,Airbnb faces antitrust investigation in multiple jurisdictions,negative,airbnb faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2025-04-18,Amazon reports unexpected loss in core business segment,negative,amazon reports unexpected loss in core business segment,0.167,0.245,0.588,-0.2023,negative
+2025-04-18,"Google misses earnings estimates, shares plunge in after-hours trading",negative,"google misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-04-19,Tesla announces major partnership deal worth billions,positive,tesla announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-04-19,Interest rate hikes pressure Amazon growth stock valuation,negative,interest rate hikes pressure amazon growth stock valuation,0.519,0.171,0.31,0.5423,positive
+2025-04-20,Intel AI division shows breakthrough performance metrics,positive,intel ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-04-20,Uber named top pick by major investment bank,positive,uber named top pick by major investment bank,0.229,0.0,0.771,0.2682,positive
+2025-04-22,Adobe posts double-digit growth in cloud services revenue,positive,adobe posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-04-22,Microsoft revenue falls short of expectations as demand weakens,negative,microsoft revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2025-04-22,Amazon posts double-digit growth in cloud services revenue,positive,amazon posts double-digit growth in cloud services revenue,0.51,0.0,0.49,0.4939,positive
+2025-04-23,Airbnb shares trade flat ahead of quarterly earnings report,neutral,airbnb shares trade flat ahead of quarterly earnings report,0.216,0.0,0.784,0.296,positive
+2025-04-24,Airbnb announces layoffs amid slowing growth concerns,negative,airbnb announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2025-04-27,Institutional investors increase stake in NVIDIA amid bullish outlook,positive,institutional investors increase stake in nvidia amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2025-04-28,Analysts split on Adobe outlook with mixed signals from data,neutral,analysts split on adobe outlook with mixed signals from data,0.0,0.0,1.0,0.0,neutral
+2025-04-28,Global recession fears mount as Netflix issues profit warning,negative,global recession fears mount as netflix issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2025-04-28,Airbnb beats revenue and earnings estimates for fifth straight quarter,positive,airbnb beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2025-04-30,Cybersecurity breach at Microsoft exposes millions of customer records,negative,cybersecurity breach at microsoft exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-05-01,Credit rating agency downgrades NVIDIA debt to junk status,negative,credit rating agency downgrades nvidia debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-05-02,"Uber launches innovative product line, shares rally",positive,"uber launches innovative product line, shares rally",0.677,0.0,0.323,0.8115,positive
+2025-05-02,Google market share declines amid increased competition,negative,google market share declines amid increased competition,0.462,0.0,0.538,0.5106,positive
+2025-05-05,Uber market share declines amid increased competition,negative,uber market share declines amid increased competition,0.478,0.0,0.522,0.5542,positive
+2025-05-05,AMD cuts full-year guidance citing macroeconomic headwinds,negative,amd cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2025-05-05,Tesla reports surge in subscription growth exceeding expectations,positive,tesla reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-05-06,"Tech selloff accelerates, Meta drops 8% in single session",negative,"tech selloff accelerates, meta drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-05-06,Strong job market data boosts Tesla and broader market,positive,strong job market data boosts tesla and broader market,0.444,0.0,0.556,0.6808,positive
+2025-05-07,Snap beats revenue and earnings estimates for fifth straight quarter,positive,snap beats revenue and earnings estimates for fifth straight quarter,0.298,0.0,0.702,0.34,positive
+2025-05-07,Intel stock surges on strong revenue growth and optimistic guidance,positive,intel stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2025-05-08,Market rally lifts AMD to all-time high on positive economic data,positive,market rally lifts amd to all-time high on positive economic data,0.423,0.0,0.577,0.765,positive
+2025-05-10,Insider selling at Adobe raises red flags among investors,negative,insider selling at adobe raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-05-11,Market downturn drags Meta stock to six-month low,negative,market downturn drags meta stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2025-05-11,"Federal Reserve signals rate cuts, boosting Meta valuation",positive,"federal reserve signals rate cuts, boosting meta valuation",0.226,0.208,0.566,0.0516,positive
+2025-05-16,"Tech selloff accelerates, Tesla drops 8% in single session",negative,"tech selloff accelerates, tesla drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-05-16,Wall Street raises price target for Snap stock,positive,wall street raises price target for snap stock,0.0,0.0,1.0,0.0,neutral
+2025-05-17,Airbnb receives regulatory approval for new product launch,positive,airbnb receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-05-18,AMD shares jump after positive clinical trial results,positive,amd shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-05-18,Supply chain crisis forces Amazon to halt production temporarily,negative,supply chain crisis forces amazon to halt production temporarily,0.133,0.32,0.547,-0.5267,negative
+2025-05-18,Intel maintains current dividend level at board meeting,neutral,intel maintains current dividend level at board meeting,0.222,0.0,0.778,0.25,positive
+2025-05-20,"Federal Reserve signals rate cuts, boosting Tesla valuation",positive,"federal reserve signals rate cuts, boosting tesla valuation",0.226,0.208,0.566,0.0516,positive
+2025-05-21,"Salesforce misses earnings estimates, shares plunge in after-hours trading",negative,"salesforce misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-05-21,Institutional investors increase stake in Netflix amid bullish outlook,positive,institutional investors increase stake in netflix amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2025-05-22,Salesforce receives regulatory approval for new product launch,positive,salesforce receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-05-23,"Federal Reserve signals rate cuts, boosting Intel valuation",positive,"federal reserve signals rate cuts, boosting intel valuation",0.226,0.208,0.566,0.0516,positive
+2025-05-23,"Salesforce reports record quarterly earnings, beating analyst expectations",positive,"salesforce reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-05-23,AMD acquires competitor in strategic growth move,positive,amd acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-05-25,NVIDIA reports unexpected loss in core business segment,negative,nvidia reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-05-26,"Netflix reports record quarterly earnings, beating analyst expectations",positive,"netflix reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-05-27,Meta announces organizational restructuring with neutral market impact,neutral,meta announces organizational restructuring with neutral market impact,0.0,0.0,1.0,0.0,neutral
+2025-05-27,"Microsoft reports record quarterly earnings, beating analyst expectations",positive,"microsoft reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-05-28,"Uber misses earnings estimates, shares plunge in after-hours trading",negative,"uber misses earnings estimates, shares plunge in after-hours trading",0.153,0.43,0.417,-0.6115,negative
+2025-05-29,Analysts downgrade Uber citing competitive pressures and margin squeeze,negative,analysts downgrade uber citing competitive pressures and margin squeeze,0.152,0.388,0.46,-0.4741,negative
+2025-06-08,Strong consumer demand drives Meta sales to new record,positive,strong consumer demand drives meta sales to new record,0.414,0.117,0.469,0.5859,positive
+2025-06-09,Apple appoints new board member from technology sector,neutral,apple appoints new board member from technology sector,0.0,0.0,1.0,0.0,neutral
+2025-06-10,Rising inflation concerns impact Adobe profit margins significantly,negative,rising inflation concerns impact adobe profit margins significantly,0.238,0.19,0.571,0.128,positive
+2025-06-10,AMD CEO resigns amid governance controversy,negative,amd ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2025-06-11,Netflix faces class-action lawsuit over misleading financial statements,negative,netflix faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-06-13,"Trade tensions escalate, weighing on Airbnb international sales",negative,"trade tensions escalate, weighing on airbnb international sales",0.0,0.278,0.722,-0.4019,negative
+2025-06-15,Amazon shares jump after positive clinical trial results,positive,amazon shares jump after positive clinical trial results,0.6,0.0,0.4,0.7579,positive
+2025-06-17,Market downturn drags Netflix stock to six-month low,negative,market downturn drags netflix stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2025-06-18,Netflix holds annual shareholder meeting with no major announcements,neutral,netflix holds annual shareholder meeting with no major announcements,0.0,0.216,0.784,-0.296,negative
+2025-06-19,Google acquires competitor in strategic growth move,positive,google acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-06-20,Adobe acquires competitor in strategic growth move,positive,adobe acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-06-23,No change in Snap strategy following management review,neutral,no change in snap strategy following management review,0.0,0.239,0.761,-0.296,negative
+2025-06-23,Cybersecurity breach at Salesforce exposes millions of customer records,negative,cybersecurity breach at salesforce exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-06-25,Analysts downgrade Intel citing competitive pressures and margin squeeze,negative,analysts downgrade intel citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2025-06-26,Strong job market data boosts Amazon and broader market,positive,strong job market data boosts amazon and broader market,0.549,0.0,0.451,0.743,positive
+2025-06-27,Intel cuts full-year guidance citing macroeconomic headwinds,negative,intel cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2025-06-27,Tesla cuts full-year guidance citing macroeconomic headwinds,negative,tesla cuts full-year guidance citing macroeconomic headwinds,0.0,0.268,0.732,-0.296,negative
+2025-06-29,Uber faces class-action lawsuit over misleading financial statements,negative,uber faces class-action lawsuit over misleading financial statements,0.0,0.477,0.523,-0.6666,negative
+2025-07-01,Strong job market data boosts Salesforce and broader market,positive,strong job market data boosts salesforce and broader market,0.444,0.0,0.556,0.6808,positive
+2025-07-02,Salesforce shares jump after positive clinical trial results,positive,salesforce shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-07-03,Adobe announces layoffs amid slowing growth concerns,negative,adobe announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2025-07-03,Cybersecurity breach at Tesla exposes millions of customer records,negative,cybersecurity breach at tesla exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-07-06,Salesforce reports unexpected loss in core business segment,negative,salesforce reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-07-07,Netflix receives regulatory approval for new product launch,positive,netflix receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-07-12,Tesla shares jump after positive clinical trial results,positive,tesla shares jump after positive clinical trial results,0.492,0.0,0.508,0.7003,positive
+2025-07-14,Industry analysts maintain hold rating on Microsoft stock,neutral,industry analysts maintain hold rating on microsoft stock,0.0,0.0,1.0,0.0,neutral
+2025-07-15,Wall Street raises price target for Salesforce stock,positive,wall street raises price target for salesforce stock,0.0,0.0,1.0,0.0,neutral
+2025-07-16,Adobe reports unexpected loss in core business segment,negative,adobe reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-07-16,Salesforce posts double-digit growth in cloud services revenue,positive,salesforce posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-07-18,AMD faces class-action lawsuit over misleading financial statements,negative,amd faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-07-18,Amazon faces class-action lawsuit over misleading financial statements,negative,amazon faces class-action lawsuit over misleading financial statements,0.143,0.437,0.42,-0.5423,negative
+2025-07-19,"Tesla launches innovative product line, shares rally",positive,"tesla launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2025-07-19,Intel loses major government contract to competitor,negative,intel loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-07-22,Netflix acquires competitor in strategic growth move,positive,netflix acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-07-27,Strong consumer demand drives Tesla sales to new record,positive,strong consumer demand drives tesla sales to new record,0.414,0.117,0.469,0.5859,positive
+2025-07-28,Analysts downgrade Airbnb citing competitive pressures and margin squeeze,negative,analysts downgrade airbnb citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2025-07-30,Market downturn drags Intel stock to six-month low,negative,market downturn drags intel stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2025-08-01,NVIDIA releases annual sustainability report highlighting ESG progress,neutral,nvidia releases annual sustainability report highlighting esg progress,0.286,0.0,0.714,0.4215,positive
+2025-08-03,Amazon reports results in line with market expectations,neutral,amazon reports results in line with market expectations,0.195,0.0,0.805,0.1779,positive
+2025-08-03,Netflix reports surge in subscription growth exceeding expectations,positive,netflix reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-08-04,Microsoft posts double-digit growth in cloud services revenue,positive,microsoft posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-08-13,"Trade tensions escalate, weighing on Snap international sales",negative,"trade tensions escalate, weighing on snap international sales",0.0,0.278,0.722,-0.4019,negative
+2025-08-13,Institutional investors increase stake in Microsoft amid bullish outlook,positive,institutional investors increase stake in microsoft amid bullish outlook,0.453,0.0,0.547,0.7003,positive
+2025-08-14,Rising inflation concerns impact Google profit margins significantly,negative,rising inflation concerns impact google profit margins significantly,0.238,0.19,0.571,0.128,positive
+2025-08-14,"Snap launches innovative product line, shares rally",positive,"snap launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2025-08-14,Adobe announces major partnership deal worth billions,positive,adobe announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-08-15,Amazon maintains current dividend level at board meeting,neutral,amazon maintains current dividend level at board meeting,0.381,0.0,0.619,0.4019,positive
+2025-08-16,"Netflix misses earnings estimates, shares plunge in after-hours trading",negative,"netflix misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-08-16,Regulatory probe into Microsoft practices sends shares tumbling,negative,regulatory probe into microsoft practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2025-08-17,Interest rate hikes pressure Google growth stock valuation,negative,interest rate hikes pressure google growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2025-08-19,Google reports surge in subscription growth exceeding expectations,positive,google reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2025-08-19,Tesla patent filing reveals ongoing R&D investments,neutral,tesla patent filing reveals ongoing rd investments,0.0,0.0,1.0,0.0,neutral
+2025-08-20,Salesforce stock surges on strong revenue growth and optimistic guidance,positive,salesforce stock surges on strong revenue growth and optimistic guidance,0.608,0.0,0.392,0.8074,positive
+2025-08-25,Insider selling at Airbnb raises red flags among investors,negative,insider selling at airbnb raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2025-08-27,NVIDIA suspends dividend payment amid cash flow concerns,negative,nvidia suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2025-09-02,Regulatory probe into Salesforce practices sends shares tumbling,negative,regulatory probe into salesforce practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2025-09-03,Intel faces class-action lawsuit over misleading financial statements,negative,intel faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-09-05,Uber cuts full-year guidance citing macroeconomic headwinds,negative,uber cuts full-year guidance citing macroeconomic headwinds,0.0,0.294,0.706,-0.3597,negative
+2025-09-10,Strong job market data boosts Microsoft and broader market,positive,strong job market data boosts microsoft and broader market,0.444,0.0,0.556,0.6808,positive
+2025-09-12,Strong job market data boosts Meta and broader market,positive,strong job market data boosts meta and broader market,0.444,0.0,0.556,0.6808,positive
+2025-09-21,"Consumer confidence rises, lifting Intel retail prospects",positive,"consumer confidence rises, lifting intel retail prospects",0.524,0.0,0.476,0.6705,positive
+2025-09-22,"Tesla exceeds profit forecasts, dividend increase announced",positive,"tesla exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-09-22,Tesla recalls major product line due to safety defects,negative,tesla recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2025-09-23,Tech sector boom pushes NVIDIA shares higher,positive,tech sector boom pushes nvidia shares higher,0.51,0.0,0.49,0.6369,positive
+2025-09-24,"Salesforce exceeds profit forecasts, dividend increase announced",positive,"salesforce exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-09-24,Salesforce AI division shows breakthrough performance metrics,positive,salesforce ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-09-26,Google loses major government contract to competitor,negative,google loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2025-09-27,Meta faces antitrust investigation in multiple jurisdictions,negative,meta faces antitrust investigation in multiple jurisdictions,0.0,0.25,0.75,-0.25,negative
+2025-10-01,"Intel reports record quarterly earnings, beating analyst expectations",positive,"intel reports record quarterly earnings, beating analyst expectations",0.182,0.273,0.545,-0.25,negative
+2025-10-02,Rising inflation concerns impact Microsoft profit margins significantly,negative,rising inflation concerns impact microsoft profit margins significantly,0.238,0.19,0.571,0.128,positive
+2025-10-02,Strong job market data boosts Uber and broader market,positive,strong job market data boosts uber and broader market,0.444,0.0,0.556,0.6808,positive
+2025-10-06,Tech sector boom pushes Apple shares higher,positive,tech sector boom pushes apple shares higher,0.51,0.0,0.49,0.6369,positive
+2025-10-06,Tesla posts double-digit growth in cloud services revenue,positive,tesla posts double-digit growth in cloud services revenue,0.368,0.0,0.632,0.3612,positive
+2025-10-07,Wall Street raises price target for AMD stock,positive,wall street raises price target for amd stock,0.0,0.0,1.0,0.0,neutral
+2025-10-09,NVIDIA faces class-action lawsuit over misleading financial statements,negative,nvidia faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2025-10-10,AMD reports unexpected loss in core business segment,negative,amd reports unexpected loss in core business segment,0.0,0.263,0.737,-0.3612,negative
+2025-10-14,"Microsoft misses earnings estimates, shares plunge in after-hours trading",negative,"microsoft misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-10-17,Airbnb announces major partnership deal worth billions,positive,airbnb announces major partnership deal worth billions,0.265,0.0,0.735,0.2878,positive
+2025-10-18,Regulatory probe into Tesla practices sends shares tumbling,negative,regulatory probe into tesla practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2025-10-19,Market downturn drags Amazon stock to six-month low,negative,market downturn drags amazon stock to six-month low,0.162,0.362,0.476,-0.2732,negative
+2025-10-19,Supply chain crisis forces NVIDIA to halt production temporarily,negative,supply chain crisis forces nvidia to halt production temporarily,0.0,0.339,0.661,-0.6249,negative
+2025-10-20,Cybersecurity breach at Snap exposes millions of customer records,negative,cybersecurity breach at snap exposes millions of customer records,0.0,0.158,0.842,-0.128,negative
+2025-10-24,AMD AI division shows breakthrough performance metrics,positive,amd ai division shows breakthrough performance metrics,0.333,0.0,0.667,0.4588,positive
+2025-10-26,"Airbnb misses earnings estimates, shares plunge in after-hours trading",negative,"airbnb misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-10-27,Analysts upgrade Adobe to buy rating amid strong market fundamentals,positive,analysts upgrade adobe to buy rating amid strong market fundamentals,0.42,0.0,0.58,0.7003,positive
+2025-11-01,Amazon CEO resigns amid governance controversy,negative,amazon ceo resigns amid governance controversy,0.212,0.287,0.5,-0.1531,negative
+2025-11-02,Credit rating agency downgrades Salesforce debt to junk status,negative,credit rating agency downgrades salesforce debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-11-02,"New government contract awarded to Salesforce, shares rise",positive,"new government contract awarded to salesforce, shares rise",0.45,0.0,0.55,0.5994,positive
+2025-11-06,"Tech selloff accelerates, AMD drops 8% in single session",negative,"tech selloff accelerates, amd drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-11-07,Google CEO resigns amid governance controversy,negative,google ceo resigns amid governance controversy,0.0,0.315,0.685,-0.3182,negative
+2025-11-13,Intel acquires competitor in strategic growth move,positive,intel acquires competitor in strategic growth move,0.25,0.0,0.75,0.25,positive
+2025-11-15,NVIDIA named top pick by major investment bank,positive,nvidia named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2025-11-17,Insider selling at Amazon raises red flags among investors,negative,insider selling at amazon raises red flags among investors,0.175,0.0,0.825,0.1779,positive
+2025-11-20,"AMD exceeds profit forecasts, dividend increase announced",positive,"amd exceeds profit forecasts, dividend increase announced",0.63,0.0,0.37,0.7003,positive
+2025-11-20,Netflix warns of supply chain disruptions affecting quarterly results,negative,netflix warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-11-21,Credit rating agency downgrades Tesla debt to junk status,negative,credit rating agency downgrades tesla debt to junk status,0.234,0.135,0.631,0.2732,positive
+2025-11-22,Strong job market data boosts AMD and broader market,positive,strong job market data boosts amd and broader market,0.444,0.0,0.556,0.6808,positive
+2025-11-26,AMD warns of supply chain disruptions affecting quarterly results,negative,amd warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-11-28,"Trade tensions escalate, weighing on Uber international sales",negative,"trade tensions escalate, weighing on uber international sales",0.0,0.278,0.722,-0.4019,negative
+2025-11-29,"Tech selloff accelerates, Salesforce drops 8% in single session",negative,"tech selloff accelerates, salesforce drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2025-11-30,Apple receives regulatory approval for new product launch,positive,apple receives regulatory approval for new product launch,0.255,0.133,0.612,0.296,positive
+2025-12-07,Apple warns of supply chain disruptions affecting quarterly results,negative,apple warns of supply chain disruptions affecting quarterly results,0.0,0.352,0.648,-0.4215,negative
+2025-12-10,Uber reports 20% revenue increase in latest quarter,positive,uber reports 20% revenue increase in latest quarter,0.404,0.0,0.596,0.4703,positive
+2025-12-10,NVIDIA announces layoffs amid slowing growth concerns,negative,nvidia announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2025-12-10,Google revenue falls short of expectations as demand weakens,negative,google revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2025-12-12,Market downturn drags Snap stock to six-month low,negative,market downturn drags snap stock to six-month low,0.0,0.388,0.612,-0.4215,negative
+2025-12-13,"Tesla misses earnings estimates, shares plunge in after-hours trading",negative,"tesla misses earnings estimates, shares plunge in after-hours trading",0.156,0.418,0.426,-0.5719,negative
+2025-12-18,Tech sector boom pushes Amazon shares higher,positive,tech sector boom pushes amazon shares higher,0.633,0.0,0.367,0.7096,positive
+2025-12-21,Airbnb named top pick by major investment bank,positive,airbnb named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2025-12-21,Amazon AI division shows breakthrough performance metrics,positive,amazon ai division shows breakthrough performance metrics,0.485,0.0,0.515,0.5719,positive
+2025-12-28,Global recession fears mount as Google issues profit warning,negative,global recession fears mount as google issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2025-12-29,"Consumer confidence rises, lifting Amazon retail prospects",positive,"consumer confidence rises, lifting amazon retail prospects",0.643,0.0,0.357,0.7351,positive
+2026-01-18,"Tech selloff accelerates, Snap drops 8% in single session",negative,"tech selloff accelerates, snap drops 8% in single session",0.0,0.0,1.0,0.0,neutral
+2026-01-25,Salesforce reports surge in subscription growth exceeding expectations,positive,salesforce reports surge in subscription growth exceeding expectations,0.478,0.0,0.522,0.6705,positive
+2026-01-25,Regulatory probe into AMD practices sends shares tumbling,negative,regulatory probe into amd practices sends shares tumbling,0.232,0.137,0.632,0.2263,positive
+2026-01-31,Insider selling at AMD raises red flags among investors,negative,insider selling at amd raises red flags among investors,0.0,0.0,1.0,0.0,neutral
+2026-02-01,Wall Street raises price target for Intel stock,positive,wall street raises price target for intel stock,0.0,0.0,1.0,0.0,neutral
+2026-02-18,Adobe revenue falls short of expectations as demand weakens,negative,adobe revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2026-02-27,Sector rotation continues with Meta moving sideways,neutral,sector rotation continues with meta moving sideways,0.0,0.0,1.0,0.0,neutral
+2026-03-03,Interest rate hikes pressure Adobe growth stock valuation,negative,interest rate hikes pressure adobe growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2026-03-16,Interest rate hikes pressure Salesforce growth stock valuation,negative,interest rate hikes pressure salesforce growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2026-03-23,"Intel launches innovative product line, shares rally",positive,"intel launches innovative product line, shares rally",0.669,0.0,0.331,0.7964,positive
+2026-03-27,Airbnb revenue falls short of expectations as demand weakens,negative,airbnb revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2026-04-04,Adobe suspends dividend payment amid cash flow concerns,negative,adobe suspends dividend payment amid cash flow concerns,0.222,0.0,0.778,0.25,positive
+2026-04-12,Meta faces class-action lawsuit over misleading financial statements,negative,meta faces class-action lawsuit over misleading financial statements,0.0,0.464,0.536,-0.6369,negative
+2026-04-19,AMD revenue falls short of expectations as demand weakens,negative,amd revenue falls short of expectations as demand weakens,0.133,0.336,0.531,-0.3182,negative
+2026-04-23,Wall Street raises price target for Uber stock,positive,wall street raises price target for uber stock,0.0,0.0,1.0,0.0,neutral
+2026-04-29,Analysts downgrade Snap citing competitive pressures and margin squeeze,negative,analysts downgrade snap citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2026-05-06,Apple recalls major product line due to safety defects,negative,apple recalls major product line due to safety defects,0.224,0.216,0.56,0.0258,neutral
+2026-05-07,Global recession fears mount as Adobe issues profit warning,negative,global recession fears mount as adobe issues profit warning,0.154,0.537,0.309,-0.7351,negative
+2026-06-05,Adobe named top pick by major investment bank,positive,adobe named top pick by major investment bank,0.205,0.0,0.795,0.2023,positive
+2026-06-06,Netflix loses major government contract to competitor,negative,netflix loses major government contract to competitor,0.0,0.277,0.723,-0.3182,negative
+2026-06-07,Amazon cuts full-year guidance citing macroeconomic headwinds,negative,amazon cuts full-year guidance citing macroeconomic headwinds,0.191,0.247,0.562,-0.128,negative
+2026-06-08,Microsoft announces layoffs amid slowing growth concerns,negative,microsoft announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
+2026-06-11,Strong consumer demand drives Intel sales to new record,positive,strong consumer demand drives intel sales to new record,0.414,0.117,0.469,0.5859,positive
+2026-06-11,Interest rate hikes pressure Meta growth stock valuation,negative,interest rate hikes pressure meta growth stock valuation,0.41,0.18,0.41,0.4215,positive
+2026-06-20,Analysts downgrade Google citing competitive pressures and margin squeeze,negative,analysts downgrade google citing competitive pressures and margin squeeze,0.136,0.384,0.48,-0.4767,negative
+2026-06-30,Intel announces layoffs amid slowing growth concerns,negative,intel announces layoffs amid slowing growth concerns,0.2,0.3,0.5,-0.25,negative
